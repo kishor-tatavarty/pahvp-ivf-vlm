@@ -56,7 +56,12 @@ This overwrites `results/predictions/bootstrap_ci.csv` with the same numbers.
 
 ### Trained weights
 
-LoRA adapters for every VLM run and the CNN checkpoints will be linked here (Hugging Face) once uploaded. `scripts/export_artifacts.py` is the script that exports them from the experiment volume.
+LoRA adapters for every VLM run (19 adapters) and the 15 CNN checkpoints (arms A, B, C x 5 seeds) are on Hugging Face: **https://huggingface.co/kishor-tatavarty/pahvp-ivf-vlm-weights**
+
+- `vlm_adapters/lora_<model>_<tag>/`: tags match the prediction files in `results/predictions/` (`v3`, `v3s1`, `v3s2` = silver, 3 seeds; `vl1e5s*` = vision LoRA 1e-5; `v3_32b` = 32B; `gcv_sg_f*` / `gcv_go_f*` = gold cross-validation folds; `v2` = the collapsed run; untagged = first pilot run).
+- `cnn_checkpoints/<arm>_seed<k>/model.pt`: ConvNeXt-Tiny state dicts for `scripts/train.py`.
+
+`scripts/export_artifacts.py` exported them from the experiment volume.
 
 ## Data
 

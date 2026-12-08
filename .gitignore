@@ -1,0 +1,15 @@
+data/
+runs/
+vlm/
+goldcv/
+*.pt
+*.safetensors
+*.npy
+*.zip
+*.aux
+*.log
+*.blg
+*.out
+__pycache__/
+.venv/
+scripts/logs/

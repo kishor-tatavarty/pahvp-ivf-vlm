@@ -1,0 +1,264 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\captionsetup{font=small,labelfont=bf}
+\newcommand{\kap}{$\kappa$}
+
+\title{Consistency Is Not Correctness: Benchmarking CNNs and Vision--Language Models for Gardner Blastocyst Grading}
+\author{V. S. Kishor Tatavarty\\
+\small Independent Researcher, Boston, MA, USA\\
+\small ORCID: 0009-0004-3846-1045}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Vision--language models (VLMs) are often proposed as image graders because they can look at a picture, follow written rules and explain their answer. We asked whether a fine-tuned VLM can grade human blastocysts on the three Gardner criteria, expansion (EXP), inner cell mass (ICM) and trophectoderm (TE), and compared it head to head with a convolutional network (CNN) on the public Kromp dataset. Both models learned from the same single-embryologist ``silver'' labels and were scored by their agreement with an expert-panel consensus on the same 300 test images. A ConvNeXt-Tiny CNN reached accuracies of 0.82, 0.73 and 0.68 for EXP, ICM and TE (mean of five seeds). Qwen2.5-VL-7B, fine-tuned with LoRA, reached 0.70, 0.61 and 0.52 (mean of three seeds), and a 32B model did no better. Accuracy flattered the VLM. Its quadratic-weighted kappa for ICM was 0.07, against 0.34 for the CNN, because it graded almost every embryo ``A''. A short round of training on expert labels removed the CNN's inherited lean toward A and raised its ICM kappa to 0.49. The same step did not improve the VLM's agreement in the one run we tested, and adapting its vision encoder at a stable learning rate helped only marginally. One configuration collapsed to a single answer for all 300 images while remaining perfectly repeatable. As a second opinion for ICM and TE, VLM--CNN disagreement sent fewer CNN errors to review than a confidence threshold at the same review rate. Across three training arms that varied patient overlap between training and test, the CNN's mean macro-F1 was similar (0.612--0.616). A linear probe on the VLM's frozen vision features reached an ICM kappa of 0.29, similar to a probe on a generic CNN: grade-related signal is linearly decodable from the VLM's encoder, yet the fine-tuned model's written grades did not reflect it. We release the code, splits and settings so that others can build on these results instead of repeating them.
+
+\medskip\noindent\textbf{Keywords:} vision--language models; blastocyst grading; Gardner score; label noise; fine-grained image classification; benchmark
+\end{abstract}
+
+\section{Introduction}
+Choosing which embryo to transfer is one of the most consequential decisions in an IVF laboratory, and it still rests largely on what an embryologist sees. The Gardner system turns that look into three grades: how far the blastocyst has expanded (1--5), how compact and populous the inner cell mass is (A--C), and how cohesive the trophectoderm is (A--C) \cite{gardner1999}. The scale is simple. Applying it consistently is not. Agreement between embryologists on ICM and TE is modest, with kappa values around 0.3--0.4 reported in multicentre work \cite{storr2017}.
+
+Image-based AI has been offered as a way to make grading more objective. Convolutional networks trained on graded images now approach embryologists on several tasks \cite{khosravi2019}, and the public Kromp dataset made it possible to compare architectures on a common benchmark with an expert-panel test set \cite{kromp2023}. A recent review asks the field for exactly this kind of shared benchmark, together with stability checks and transparent reporting \cite{durbin2027}.
+
+Vision--language models add something CNNs lack. They take an image and a written instruction, answer in words, and can be told the grading rules in plain language. That makes them a plausible way to approximate parts of the embryologist's workflow: reading the image, applying the rules and explaining the call. VLMs have already been fine-tuned to describe embryo morphology in natural language \cite{neu2026}. Whether they can grade each Gardner criterion as well as a CNN has not, to our knowledge, been tested on an expert-labelled benchmark.
+
+There are reasons for caution. Outside medicine, VLMs trail dedicated classifiers on standard image classification \cite{zhang2024}, and they tend to lean on language when the visual difference that matters has no ready name \cite{shahgir2026}. In chest radiography, fine-tuning a VLM's vision encoder has been reported to overfit badly regardless of model size \cite{fisher2025}. Embryo grading is a hard case of this problem. The difference between ICM grades A and B is a matter of how tightly cells pack, not of naming an object.
+
+This study is a controlled attempt to find out. We trained a CNN and a VLM on the same images and labels, tested both on the same expert-panel set, and then asked why they differed. Our contributions are:
+\begin{enumerate}
+\item A head-to-head benchmark of a CNN and a fine-tuned VLM (7B and 32B) for per-criterion Gardner grading on the Kromp expert-panel test set.
+\item Evidence that accuracy can hide an absence of discrimination: the VLM's ICM accuracy looks respectable while its kappa is close to zero.
+\item A separation of two causes. Single-grader label bias limits the CNN and is corrected by a small amount of expert supervision; it does not explain the VLM's gap.
+\item A linear probe showing that ICM and TE signal is linearly decodable from the VLM's own vision encoder, which points to the step from encoder features to written grades.
+\item A test of the VLM as a second opinion, against cheaper alternatives.
+\item A measured, rather than assumed, account of patient leakage in this dataset.
+\end{enumerate}
+We report negative results as plainly as positive ones. The aim is to give the next group a reliable starting point, so that they need not repeat what is already known not to work.
+
+\section{Related work}
+We trace the field as a progression of methods rather than as a systematic review. Each step changed what the model could see and how its decision could be checked.
+
+\paragraph{From measured features to CNNs.} The earliest automated approaches measured the embryo directly: segmenting the blastocoel, the ICM and the TE ring, then deriving areas, diameters and texture. These features are interpretable, but they depend on fragile segmentation. CNNs replaced the hand-built measurements with filters learned from graded images. Trained on large time-lapse collections, they reached high agreement with embryologists' quality classes \cite{khosravi2019}. Earlier work by the present author and colleagues combined a CNN with an LSTM and used local explanations (LIME) to show which image regions drove a good-versus-poor embryo call \cite{kodali2025}. Their limitation is the opposite one: the learned features work, but they are harder to explain.
+
+\paragraph{The Kromp benchmark.} Kromp and colleagues released 2,344 static day-5 blastocyst images with Gardner labels from a single embryologist, plus 300 images re-graded by an expert panel with recorded agreement \cite{kromp2023}. That split, a large weakly labelled training set and a small consensus test set, is what makes our comparison possible. The authors benchmarked several architectures; their strongest models reached about 0.85 accuracy for expansion and 0.69 and 0.62 for ICM and TE, against embryologists at 0.78, 0.74 and 0.70 on the same panel labels \cite{kromp2023}. Expansion is the easiest criterion for machines and humans alike. ICM and TE remain hard. Multi-task models that share one image representation across the three criteria have since been proposed on related data \cite{angabini2026}.
+
+\paragraph{Language models in embryo assessment.} Language models have entered the field in three roles. As \emph{describers}, fine-tuned VLMs generate natural-language accounts of embryo morphology and developmental stage; InVitroVision fine-tuned PaliGemma-2 on 1,000 captioned frames and outperformed a commercial model on description quality \cite{neu2026}. These describers build on general vision--language pre-training such as BLIP, which pairs an image encoder with a text decoder \cite{li2022blip}. As \emph{arbiters}, an LLM has been used to reconcile the text outputs of several CNNs without seeing the images itself \cite{shim2026}. Given five worked examples it matched a statistical meta-model, but without them its weighted F1 was 0.20. As \emph{explainers}, small language models have been used to turn the outputs of specialised embryo classifiers into text that embryologists can read \cite{leon2025}. General-purpose chatbots used without training fare poorly: in a study presented at ESHRE 2026, four public models predicted live birth from blastocyst images with an AUROC of 0.52--0.64 and agreed poorly with embryologists' Gardner grades \cite{nicholson2026}. Closest in spirit, Guo and colleagues used BioMedCLIP to annotate morphology concepts on Day-3 embryo images without manual concept labels, then trained an interpretable grader aligned to those concepts \cite{guo2026mca}. There the VLM supplies labels for a conventional network; it is not itself the grader. None of these studies fine-tunes a VLM to predict the three Gardner criteria separately and compares it with a CNN on an expert-panel test set.
+
+\paragraph{VLMs as image classifiers, beyond IVF.} A growing body of work outside IVF finds the same weakness we report. General VLMs underperform CLIP-style classifiers on standard benchmarks, even when they use a CLIP encoder \cite{zhang2024}. They are weak at fine-grained visual categories \cite{kim2024finer}, and a recent analysis argues they bypass visual comparison when a detail lacks a semantic label \cite{shahgir2026}. In medical imaging, supervised CNNs remain strong baselines against biomedical VLMs \cite{tong2025}, LoRA-tuned VLMs can underperform classical models across tasks \cite{raval2026}, and fine-tuning Qwen2.5-VL's vision encoder on chest radiographs has been reported to overfit regardless of model size \cite{fisher2025}. Most of these studies are binary diagnoses scored by accuracy or AUC. Ordinal grading under controlled label quality, scored by agreement as well as accuracy, is rarely examined.
+
+\paragraph{Leakage, label noise and stability.} Three threats recur across medical image AI. \emph{Leakage}, such as images from the same patient appearing in training and test, can inflate results and is a known source of irreproducibility \cite{kapoor2023}. \emph{Label noise} matters most when the training labels come from one grader and the test labels from a panel; methods that model label errors explicitly exist \cite{northcutt2021}, but the size of the effect in embryo grading is seldom measured. \emph{Instability} means that retraining the same model can change individual predictions; a recent study of 50 replicate CNNs found modest agreement between replicates and a notable share of critical disagreements \cite{thirumalaraju2026}, and the review in \cite{durbin2027} calls for such checks. We address each threat directly in the design that follows.
+
+\section{Data and study design}
+All experiments use the public Kromp blastocyst dataset \cite{kromp2023}: 2,344 static day-5 images. All images were taken at one centre and graded by one senior embryologist. The 2,044 images that carry only these ``silver'' labels form our training pool. The other 300 carry ``gold'' labels and form our only test set: embryologists from 11 clinics graded them, and after low-accuracy graders were excluded, the majority of seven, including the silver grader, set the label, with disagreements re-voted and discussed to consensus \cite{kromp2023}. Throughout, ``correct'' means agreement with this panel consensus, which is a reference standard rather than biological truth. The 300 gold images come from 249 patients (202 with one image, 43 with two, four with three). Panel grades for ICM were A 153, B 68, C 17 and ND 54 (8 NA); for TE they were A 122, B 82, C 30 and ND 54 (12 NA). No image from the test set is used to choose a model, a threshold or a stopping point, except in the gold cross-validation of Section~\ref{sec:goldcv}, which is reported separately.
+
+\paragraph{Labels.} Expansion is graded 1--5. ICM and TE are graded A, B or C, or ND (not defined) when expansion is 1 or 2 and the structures cannot yet be judged. Images marked NA (not assessable) for a criterion are excluded from that criterion's scoring. Of the 80 combinations the three scales allow in principle, only 29 are valid under the Gardner rules, because an expansion of 1 or 2 forces ICM and TE to ND.
+
+\paragraph{The two label sources disagree in one direction.} The silver grader gave ICM an A in 79\% of gradable images; the panel gave A in 64\%. For TE the figures are 65\% and 52\%. Any model trained on silver labels inherits that leniency unless something corrects it. Because the silver grader also sits on the panel, this gap probably understates the grader's lean.
+
+\paragraph{Patients and leakage.} Filenames encode a patient prefix; taking the digits before the first underscore as the patient identifier gave 851 identifiers, while the dataset paper reports 837 patients. We could not reconcile the difference from the released metadata. If some patients carry more than one prefix, a few could span our splits, which would make the clean arm slightly leakier than intended. Two hundred patients in the gold test set also contribute images to the silver training pool. Rather than only removing them, we measured their effect with three training arms (Table~\ref{tab:arms}). Within each arm we split patients 70/15/15 into training, validation and calibration sets, so that no patient spans two sets, and repeated the split with five seeds. All VLM experiments use the seed-0 training split of arm B, the same images the seed-0 CNN learned from. The dataset also includes clinical variables. We did not use them; this study is about the image alone.
+
+\begin{table}[t]
+\centering\small
+\caption{Training arms used to measure patient leakage.}\label{tab:arms}
+\resizebox{\linewidth}{!}{\begin{tabular}{llrl}
+\toprule
+Arm & Training pool & Images & Purpose\\
+\midrule
+A, leaky & All silver images, including test-set patients & 2,044 & What most published work uses\\
+B, clean & Test-set patients removed & 1,415 & Primary analysis\\
+C, size-matched leaky & Random subsample of A, matched to B's size & $\approx$1,416 & Separates leakage from size\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Methods}
+\subsection{CNN baseline}
+We used ConvNeXt-Tiny \cite{liu2022convnext} initialised from ImageNet, with three independent linear heads: five classes for expansion and four each for ICM and TE (A, B, C, ND). The heads are deliberately independent, so that any violation of the Gardner rules is the model's own and can be counted. Images were resized to $320\times320$ and augmented with flips, rotation and mild colour jitter. Losses were cross-entropy with inverse-square-root class weights. We trained with AdamW (learning rate $10^{-4}$, weight decay 0.05, cosine schedule, batch 32) for up to 25 epochs, stopping after 6 epochs without improvement in validation macro-F1. Every arm and seed was trained the same way.
+
+\subsection{VLM grader}
+We used Qwen2.5-VL-7B-Instruct \cite{bai2025qwen}, and Qwen2.5-VL-32B-Instruct for the scale comparison. The model received the image and the instruction below, and its answer was parsed as JSON.
+\begin{quote}\small\ttfamily\raggedright\sloppy
+Grade this day-5 human blastocyst with the Gardner system. Expansion 1-5; ICM and TE A, B or C; if expansion is 1 or 2, ICM and TE are ND. Answer ONLY with JSON: \{"expansion": <1-5>, "icm": "A|B|C|ND", "te": "A|B|C|ND"\}
+\end{quote}
+
+\paragraph{Without training.} In zero-shot mode the model saw only the instruction. In few-shot mode it also saw six graded example images from the arm-B training set. We tested both on a pilot sample, sampling each image several times to measure consistency.
+
+\paragraph{Fine-tuning.} We trained low-rank adapters (LoRA \cite{hu2022lora}, rank 16, alpha 32, dropout 0.05) on the language model's attention and feed-forward projections. Training images were the 975 images of the arm-B seed-0 training split, the same images the seed-0 CNN learned from; the target was the JSON answer, with the loss masked over the prompt. We used AdamW with a one-cycle schedule (peak $10^{-4}$), gradient accumulation over 8 images, 3 epochs and gradient checkpointing, and kept the adapter with the lowest validation loss. Decoding was greedy. Configurations are listed in Table~\ref{tab:vlmruns}. Class balancing drew training images with probability proportional to the inverse square root of their ICM and TE class frequencies. Vision LoRA targeted the attention and feed-forward projections of the vision transformer blocks. We confirmed on the first step of each vision run that the vision adapters received gradients.
+
+\begin{table}[t]
+\centering\small
+\caption{Fine-tuned VLM configurations.}\label{tab:vlmruns}
+\begin{tabular}{lllll}
+\toprule
+Run & Image size & Vision encoder & Class balancing & Seeds\\
+\midrule
+v1 & 448 & Frozen & No & 1\\
+v2 & 672 & LoRA, learning rate $10^{-4}$ & Yes & 1\\
+v3 (main) & 672 & Frozen & Yes & 3\\
+32B & 672 & Frozen & Yes & 1\\
+Vision $10^{-5}$ & 672 & LoRA, learning rate $10^{-5}$ (language $10^{-4}$) & Yes & 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Calibration and selective prediction}
+For the CNN we fitted temperature scaling \cite{guo2017} on the calibration split and measured expected calibration error. We then asked how error falls as the model abstains on its least confident cases, comparing maximum probability, margin, entropy, a five-seed ensemble and conformal prediction with adaptive prediction sets \cite{romano2020} at 90\% coverage, reported as risk--coverage curves \cite{geifman2017}.
+
+\subsection{Gold cross-validation}\label{sec:goldcv}
+To test whether label quality explains each model's errors, we split the 300 gold images into five patient-grouped folds of 60 and trained on four folds at a time. Three supervision modes were compared on the held-out fold: \emph{silver only} (the existing models), \emph{silver then gold} (the silver model fine-tuned on the gold folds; CNN 10 epochs at $2\times10^{-5}$, VLM 2 epochs at $5\times10^{-5}$ from the v3 adapter), and \emph{gold only} (CNN from ImageNet, 25 epochs at $10^{-4}$; VLM from a fresh adapter, 3 epochs). The CNN used five seeds, the VLM one. These estimates come from cross-validation on the test images and are not external-test performance.
+
+\subsection{Second-opinion test}
+A second model is useful only if its disagreement points to the first model's errors better than something cheaper does. We sent a case to human review when the VLM and the CNN disagreed, and compared the error left among accepted cases with two cheaper rules at the same review rate: disagreement between two CNN seeds, and referral of the CNN's least confident cases.
+
+\subsection{Linear probe}
+To locate where the VLM loses the ICM and TE signal, we extracted frozen image features from Qwen2.5-VL-7B's vision encoder (mean- and max-pooled over patch tokens, 672-pixel input) and, as a control, from an ImageNet ConvNeXt-Tiny (320 pixels). Both feature sets were standardised and compressed to 256 principal components, with the scaler and the PCA fitted on the training split only and then applied to the validation and test images. A logistic-regression probe with balanced class weights was then trained on the silver training split, its regularisation chosen on the validation split by macro-F1, and tested on the 300 gold images.
+
+\subsection{Metrics}
+We report accuracy and macro-F1 per criterion, excluding NA images. Because the grades are ordinal, we also report quadratic-weighted kappa \cite{cohen1968}: over expansion grades 1--5, and over A/B/C for ICM and TE, restricted to images that both the panel and the model graded A, B or C. To make label bias visible, we report each model's \emph{A-rate}, the share of gradable images it calls A, beside the panel's rate. ICM and TE kappa exclude images that either the panel or the model graded ND; a model's ND on a panel A/B/C image still counts as an error in accuracy. Such cases were rare (at most 7 of 238 gradable ICM images and 7 of 234 TE images in any run). Confidence intervals (95\%) come from a paired bootstrap over the 249 patients behind the 300 gold images (2,000 resamples, each patient drawn with all of its images); a configuration with several seeds has its kappa averaged over seeds within each resample, so the intervals reflect image sampling, while seed-to-seed spread is reported separately as an SD.
+
+\section{Results}
+\subsection{Similar results across the three patient-overlap arms}
+The three training arms gave similar CNN performance. Mean macro-F1 across the three criteria was 0.612 for the leaky arm, 0.616 for the clean arm and 0.614 for the size-matched leaky arm, over five seeds each. With our inferred patient identifiers, two hundred shared patients did not measurably help the model, although we report no interval for this comparison. Because patient identifiers were inferred and the comparison has no uncertainty interval, this does not establish that patient overlap has no effect. All further results use the clean arm.
+
+\subsection{Main comparison}
+Table~\ref{tab:main} brings every model and supervision mode together. Panel A, with silver training and the untouched test set, is the primary benchmark. Panel B comes from cross-validation on the same 300 test images (Section~\ref{sec:goldcv}) and is exploratory. For reference, the dataset authors' best models reached about 0.85, 0.69 and 0.62 accuracy, and embryologists 0.78, 0.74 and 0.70, against the same panel labels \cite{kromp2023}. Our silver-trained CNN sits close to the embryologists on all three criteria. The fine-tuned VLM is about ten points behind on expansion and further behind on TE. The gap is the same when both models learn from the identical seed-0 training images (panel A$'$): the CNN reached 0.79, 0.73 and 0.66 accuracy with an ICM kappa of 0.40, against the VLM's 0.70, 0.62 and 0.55 with an ICM kappa of 0.00.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Agreement with the expert-panel consensus on the 300 gold images. Mean $\pm$ SD across seeds where a configuration has several; $\kappa$ is quadratic-weighted. Panel A is the primary benchmark (silver training, untouched test set); panel A$'$ compares the CNN and VLM trained on the identical seed-0 images. Panel B is exploratory: patient-grouped 5-fold cross-validation on the same 300 test images.}\label{tab:main}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llcccccccc}
+\toprule
+Model & Supervision & Runs & EXP acc & ICM acc & TE acc & EXP \kap & ICM \kap & TE \kap\\
+\midrule
+\multicolumn{9}{l}{\textit{A. Primary benchmark (silver labels)}}\\
+CNN ConvNeXt-T & Silver & 5 & 0.815$\pm$0.026 & 0.729$\pm$0.015 & 0.680$\pm$0.019 & 0.893$\pm$0.016 & 0.342$\pm$0.063 & 0.551$\pm$0.048\\
+VLM Qwen2.5-VL-7B & Silver & 3 & 0.699$\pm$0.029 & 0.610$\pm$0.028 & 0.523$\pm$0.023 & 0.767$\pm$0.058 & 0.068$\pm$0.102 & 0.110$\pm$0.085\\
+VLM 7B, vision $10^{-5}$ & Silver & 3 & 0.690$\pm$0.024 & 0.604$\pm$0.039 & 0.502$\pm$0.030 & 0.740$\pm$0.071 & 0.103$\pm$0.083 & 0.071$\pm$0.052\\
+VLM Qwen2.5-VL-32B & Silver & 1 & 0.718 & 0.613 & 0.528 & 0.743 & 0.046 & 0.118\\
+\midrule
+\multicolumn{9}{l}{\textit{A$'$. Matched seed 0: identical 975 training images}}\\
+CNN ConvNeXt-T & Silver & 1 & 0.792 & 0.733 & 0.656 & 0.882 & 0.395 & 0.490\\
+VLM Qwen2.5-VL-7B & Silver & 1 & 0.698 & 0.616 & 0.549 & 0.801 & $-$0.002 & 0.150\\
+\midrule
+\multicolumn{9}{l}{\textit{B. Exploratory: gold cross-validation on the test cohort}}\\
+CNN ConvNeXt-T & Silver$\rightarrow$gold & 5 & 0.841$\pm$0.014 & 0.723$\pm$0.031 & 0.726$\pm$0.012 & 0.907$\pm$0.007 & 0.486$\pm$0.073 & 0.683$\pm$0.031\\
+CNN ConvNeXt-T & Gold only & 5 & 0.846$\pm$0.011 & 0.675$\pm$0.018 & 0.674$\pm$0.022 & 0.904$\pm$0.007 & 0.326$\pm$0.039 & 0.552$\pm$0.053\\
+VLM Qwen2.5-VL-7B & Silver$\rightarrow$gold & 1 & 0.715 & 0.582 & 0.493 & 0.757 & 0.036 & 0.058\\
+VLM Qwen2.5-VL-7B & Gold only & 1 & 0.570 & 0.503 & 0.431 & 0.295 & 0.064 & 0.080\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Accuracy hides the VLM's missing discrimination}
+On accuracy alone, the VLM's ICM score of 0.61 looks like a weaker version of the CNN's 0.73. Kappa tells a different story. The CNN's ICM kappa is 0.34 (95\% CI 0.24--0.44); the VLM's is 0.07 (0.01--0.13), and no VLM configuration exceeds 0.11 on ICM or 0.12 on TE. The CNN's advantage is 0.27 in ICM kappa (0.19--0.37) and 0.44 in TE kappa (0.35--0.53). A kappa near zero means agreement no better than chance once the class frequencies are accounted for. The VLM earns its accuracy mainly by calling most embryos A, which happens to be the most common panel grade.
+
+Expansion is different. All models reach high kappa on expansion (VLM 0.74--0.77, CNN 0.89--0.91), because the expansion grades differ in gross size and shape, which any reasonable image encoder sees. The VLM's failure is specific to the fine-grained criteria.
+
+\subsection{Expert labels improved the CNN, not the VLM}
+Trained on silver labels, the CNN calls A almost exactly as often as its silver teacher did (Figure~\ref{fig:arate}). Fine-tuning on a few hundred gold labels brings it close to the panel's rate and raises its ICM kappa from 0.34 to 0.49, a gain of 0.14 (95\% CI 0.05--0.23); TE kappa rises by 0.13 (0.08--0.18) (Table~\ref{tab:main}, panel B). The VLM calls A more often than both its teacher and the panel in every configuration, and gold labels barely moved it in the tested run. Gold fine-tuning both changes the labels and adds training on new images, and we ran no control that continued training on silver labels, so this exploratory analysis does not isolate label quality from extra training. It is consistent with label bias limiting the CNN, and it gives no sign that label bias explains the VLM's gap.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{fig1_arate.pdf}
+\caption{Expert labels pull the CNN's ICM A-rate to the panel's level; the VLM's stays high. Share of gradable gold images graded ICM A by each model and supervision mode. Blue: after fine-tuning on expert (gold) labels. Dashed lines: the expert panel's and the silver grader's rates. Gold modes are 5-fold cross-validated on the test images.}\label{fig:arate}
+\end{figure}
+
+\subsection{The VLM before training, and a collapse that looked stable}
+Without training, the VLM was close to guessing. On a 20-image pilot, zero-shot accuracy was 0.14, 0.35 and 0.56 for EXP, ICM and TE, and the same image received the same answer across repeated samples only 20--45\% of the time. Six worked examples raised accuracy to 0.37, 0.54 and 0.63, mostly by teaching the model to answer A. With greedy decoding the few-shot model gave an expansion of 3 or 4 and ``AA'' to almost everything.
+
+Fine-tuning taught the format and the rules. The first fine-tuned model (v1, 448 pixels) reached 0.71, 0.58 and 0.48 but used only A or ND for ICM and TE and never predicted expansion 2 or 5. Every fine-tuned run respected the Gardner dependency: when it graded expansion 1 or 2, it returned ND for ICM and TE.
+
+The v2 run, which also adapted the vision encoder at a learning rate of $10^{-4}$, collapsed. It returned expansion 4 with ICM A and TE A for all 300 test images. Its training loss fell quickly and then stayed flat, which is what a model does once it finds that a single answer is cheap to predict. It was perfectly repeatable and almost entirely uninformative, which is the plainest example in this study of consistency without correctness.
+
+The collapse depended on the configuration: with the vision learning rate lowered to $10^{-5}$, three seeds trained stably and gave varied answers. They did not, however, learn to separate the ICM grades: ICM kappa rose from 0.07 to 0.10 (difference 0.04, 95\% CI $-0.00$ to 0.07), still far below the CNN's 0.34, and TE kappa did not improve ($-0.04$, $-0.09$ to 0.01). One collapsed run cannot show whether adapting the encoder carries broader risks.
+
+\subsection{CNN calibration and its confident errors}
+After temperature scaling, the CNN's confidence became a useful guide to its errors. Referring the least confident cases cut ICM error from 27.1\% at full coverage to 20.3\% at 80\% and 9.2\% at 50\%; for TE the figures were 32.0\%, 26.0\% and 16.5\%. A five-seed ensemble did slightly better (ICM 19.7\% at 80\% coverage). Conformal prediction with adaptive sets, at 90\% coverage, returned a single grade for only 1--5\% of images, which is not usable in practice. Temperature scaling reduced the expected calibration error from 0.13 to 0.11 for ICM and from 0.15 to 0.11 for TE; expansion was already well calibrated at 0.06. The miscalibration that remains is itself a sign of the label shift, because the calibration split carries silver labels.
+
+The errors that survive high confidence are telling. Pooled over the five seeds (300 test images each), 57 ICM predictions made with calibrated confidence of at least 0.9 were wrong, about 11 per model, and 43 of those were B graded as A. For TE, 29 of 44 confident errors were B graded as A. These cases cluster where the panel itself agreed least. The CNN is not randomly wrong; it is confidently lenient in the same direction as its teacher.
+
+\subsection{The VLM as a second opinion}
+We asked whether VLM--CNN disagreement points to CNN errors. We compared the seed-0 CNN with the seed-0 7B VLM (and, in Figure~\ref{fig:referral}, the 32B model). The review rate is set by the disagreement itself, and the confidence rule refers the same number of cases; no test label is used to choose either. Figure~\ref{fig:referral} compares the error left among accepted cases under three referral rules. At the review rate VLM--CNN disagreement produces, about a quarter of cases for ICM and a third for TE, the error among accepted cases was 23\% for ICM and 30\% for TE; referring the CNN's least-confident cases at the same rate left 18\% and 24\% (differences 0.05, 95\% CI 0.01--0.10, and 0.06, 0.01--0.12). The confidence rule also sent more of the CNN's errors to review: 49\% against 35\% for ICM, and 54\% against 42\% for TE. For expansion the two rules could not be told apart.
+
+On this test set, for ICM and TE, confidence referral did better than VLM--CNN disagreement and needs no second model. The reason is visible in the disagreements themselves: when the two models differ, the CNN is right 57--65\% of the time and the VLM 16--30\%. Most disagreements are the VLM's own errors, so they send correct CNN grades to review. Even an oracle that always picked whichever model was right would lift ICM accuracy only from 0.73 to about 0.78. Both rules measure what is left among accepted cases; neither shows whether a human reviewer would correct the referred ones.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{fig2_referral.pdf}
+\caption{Referring the CNN's least-confident cases beats referring VLM--CNN disagreements. Error among accepted cases (lower is better) against the share of cases accepted without review. Curve: mean of five CNN seeds after temperature scaling; points: seed-0 CNN at the review rate each rule produces. Expansion is omitted because the rules perform about equally.}\label{fig:referral}
+\end{figure}
+
+\subsection{What the VLM's encoder carries}
+A simple linear probe on the VLM's frozen vision features separated ICM grades as well as a probe on a generic ImageNet CNN, and both came close to the fine-tuned CNN (ICM kappa 0.34, Table~\ref{tab:main}). Inside the fine-tuned VLM, the same encoder produced written grades with an ICM kappa of 0.07 (Table~\ref{tab:probe}). The probe's ICM A-rate also sat close to the panel's 64\%, while the VLM's written answers called A in 85--94\% of images. Grade-related signal is therefore linearly decodable from the frozen encoder under this probe. The probe and the VLM differ in objective, class weighting and decoding, so this result does not by itself show where the generative model loses the signal. It motivates testing a classifier head on these features; it does not show that the generative decoder can exploit them. Without compression, the ConvNeXt probe gave similar results (ICM kappa 0.21, TE 0.49); the uncompressed Qwen probe did not converge in reasonable time.
+
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Linear probes on frozen image features, trained on silver labels and tested on the 300 gold images. Both feature sets were compressed to 256 principal components.}\label{tab:probe}
+\resizebox{\linewidth}{!}{\begin{tabular}{lcccccccc}
+\toprule
+Frozen features & EXP acc & ICM acc & TE acc & EXP \kap & ICM \kap & TE \kap & ICM A-rate & TE A-rate\\
+\midrule
+ConvNeXt-T, ImageNet & 0.691 & 0.647 & 0.635 & 0.817 & 0.277 & 0.489 & 67\% & 62\%\\
+Qwen2.5-VL-7B vision encoder & 0.688 & 0.664 & 0.628 & 0.791 & 0.290 & 0.420 & 66\% & 57\%\\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\section{Discussion}
+The short version is that a fine-tuned VLM learned how to answer like an embryologist before its answers reflected the fine detail of the image. It picked up the output format, the Gardner dependency between expansion and the other two grades, and the gross differences in expansion. Its written ICM and TE grades did not reflect the signal a linear probe can read from its own encoder, and nothing we tried in fine-tuning changed that materially.
+
+\subsection{Why the CNN works}
+The CNN's advantage is easy to state. Every one of its filters was adapted to embryo images, and its loss acts directly on the grade: one score per class, compared with the label. About 28 million parameters learning from about a thousand images is a reasonable match. Its main ceiling in this dataset is not capacity but its teacher. A single grader's leniency toward A becomes the model's leniency, and it shows up as confident B-to-A errors. Continued training on a few hundred expert-labelled images brought its A-rate close to the panel's and lifted ICM agreement from a kappa of 0.34 to 0.49. Because that step also adds training on new images, we cannot attribute the whole gain to label quality. On this dataset, a small adjudicated label set improved the CNN more than any change we made to the VLM.
+
+\subsection{Why the VLM falls short}
+We see four possible reasons. Only the first is directly supported by an experiment; the others are hypotheses we did not test.
+\begin{enumerate}
+\item \textbf{The encoder carries signal the answers do not reflect.} A class-balanced linear probe on the VLM's frozen vision features reached an ICM kappa of 0.29, similar to a generic CNN. The fine-tuned model's written grades do not reflect that signal. Differences in objective and class handling may explain part of the gap, so we read this as a pointer to where the failure lies rather than as proof.
+\item \textbf{The learning signal reaches the grade weakly.} The VLM is trained to write the whole answer, so the grade letter is only a small part of the tokens its loss covers. We did not measure how the loss is distributed, but if the grade receives little of the signal, ``A'' would be the cheapest guess under uncertainty, and the collapse of v2 would be the extreme form of this.
+\item \textbf{Scale did not help here.} The 32B model, in a single run, matched the 7B model on every criterion. Within this model family and training recipe, a larger language model did not improve agreement.
+\item \textbf{There may be no words for the difference.} Recent work suggests VLMs bypass visual comparison when a fine detail has no semantic label \cite{shahgir2026}. ``Many cells, tightly packed'' versus ``several cells, loosely grouped'' may be such a detail. Our probe result is consistent with that account, but we did not test it.
+\end{enumerate}
+The exploratory gold cross-validation points the same way. On the test cohort, expert labels improved CNN agreement but did not improve the VLM in the tested run, so label bias alone does not appear to explain the VLM's gap.
+
+\subsection{Consistency, accuracy and correctness}
+VLMs are sometimes promoted as more objective than people because they give the same answer every time. Our results show why that argument needs care. With greedy decoding, repeatability is guaranteed by construction, so it says nothing about quality. The most repeatable model in this study was the one that gave every embryo the same grade. Accuracy can mislead in a similar way when one class dominates: the VLM's ICM accuracy of 0.61 came with a kappa of 0.07. Repeatability here means identical output from a fixed checkpoint under greedy decoding; it is not stability across training seeds, which for the VLM was poor (ICM kappa SD 0.10 across three seeds, against 0.06 for the CNN across five). We suggest that any evaluation of a VLM grader report an agreement statistic, seed-to-seed variation and the distribution of predicted classes beside accuracy.
+
+\subsection{What the VLM did learn}
+The fine-tuned VLM is not without value. In our evaluation it produced valid structured (JSON) output, followed the Gardner dependency rule between expansion and the other two grades, and handled the coarse expansion criterion reasonably. We did not test explanations or checks against written policy; the evaluated prompt asked for JSON only. The probe suggests a design worth testing: a small classification head on the VLM's own vision features, with the language model kept for structured output.
+
+\subsection{What we did not try}
+We list the open doors so that others do not walk through ours again. We did not fully fine-tune the vision encoder, train a classification head on VLM features beyond a linear probe, or try other VLM families such as PaliGemma, InternVL or medical VLMs. We did not train on larger or multi-centre data, on time-lapse sequences, or on soft labels from several experts. We did not ask the model to reason step by step before grading, and we did not have embryologists rate the model's explanations. Each of these could change the picture, and each is now easier to test against the baseline we report.
+
+\section{Limitations}
+This is a single-centre dataset of static images, graded by one embryologist for training and one panel for testing. The panel consensus is a reference standard, not biological truth, and it includes the silver grader, so it is not fully independent of the training labels. Patient identifiers were inferred from filenames and do not match the dataset's patient count exactly. Our findings on leakage, in particular, may not hold for multi-centre or time-lapse data. The gold test set has 300 images, so differences of a few points are within noise; we report seed variation where we have it, but several VLM configurations ran with one seed because of cost. The gold cross-validation reuses the test images and should be read as an analysis of supervision, not as an independent estimate of performance. We tested one VLM family at two sizes, with parameter-efficient fine-tuning only. We did not link grades to pregnancy or live-birth outcomes, so nothing here speaks to which model would select better embryos. The second-opinion test measures residual error after referral, not how a human reviewer would act on the referred cases. Finally, a VLM's apparent repeatability depends on decoding settings; ours used greedy decoding throughout the fine-tuned evaluations.
+
+\section{Conclusion}
+We set out to learn whether a vision--language model can grade blastocysts the way an embryologist does, and we tested it as fairly as we could: the same images, the same labels and the same expert test set as a CNN. In this benchmark, it did not. The fine-tuned VLM learned the language of grading, the rules and the format. A linear probe can read ICM and TE signal from its own vision encoder, yet its written grades did not reflect it. A larger model did not help, in the tested run, expert labels did not improve it, and adapting its vision encoder gently helped only marginally. The CNN, by contrast, inherited its teacher's lean toward A, and continued training on a small set of expert labels largely removed it.
+
+We do not read this as the end of VLMs in embryology. We read it as a dated baseline. VLMs change quickly, and the next generation may close the gap. When it does, these results, code and splits should make the improvement easy to measure, and the lessons about accuracy, agreement and consistency should make it hard to overstate.
+
+\section*{Data and code availability}
+The Kromp dataset is publicly available from its authors \cite{kromp2023}. Our code, data splits, training configurations, per-image predictions and evaluation outputs are available at \url{https://github.com/kishor-tatavarty/pahvp-ivf-vlm}; the trained LoRA adapters and CNN checkpoints are linked from that repository.
+
+\section*{Competing interests}
+The author declares no competing interests.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+\end{document}

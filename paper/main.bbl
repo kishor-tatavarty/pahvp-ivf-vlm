@@ -1,0 +1,185 @@
+\begin{thebibliography}{10}
+
+\bibitem{gardner1999}
+D.~K. Gardner and W.~B. Schoolcraft.
+\newblock In vitro culture of human blastocysts.
+\newblock In R.~Jansen and D.~Mortimer, editors, {\em Towards Reproductive
+  Certainty: Fertility and Genetics Beyond 1999}, pages 378--388. Parthenon,
+  1999.
+
+\bibitem{storr2017}
+A.~Storr, C.~A. Venetis, S.~Cooke, S.~Kilani, and W.~Ledger.
+\newblock Inter-observer and intra-observer agreement between embryologists
+  during selection of a single day 5 embryo for transfer: a multicenter study.
+\newblock {\em Human Reproduction}, 32(2):307--314, 2017.
+
+\bibitem{khosravi2019}
+P.~Khosravi, E.~Kazemi, Q.~Zhan, et~al.
+\newblock Deep learning enables robust assessment and selection of human
+  blastocysts after in vitro fertilization.
+\newblock {\em npj Digital Medicine}, 2:21, 2019.
+
+\bibitem{kromp2023}
+F.~Kromp, R.~Wagner, B.~Balaban, V.~Cottin, I.~Cuevas-Saiz, C.~Schachner,
+  P.~Fancsovits, M.~Fawzy, L.~Fischer, N.~Findikli, B.~Kova{\v{c}}i{\v{c}},
+  D.~Ljiljak, I.~Mart{\'\i}nez-Rodero, L.~Parmegiani, O.~Shebl, X.~Min, and
+  T.~Ebner.
+\newblock An annotated human blastocyst dataset to benchmark deep learning
+  architectures for in vitro fertilization.
+\newblock {\em Scientific Data}, 10:271, 2023.
+
+\bibitem{durbin2027}
+C.~G. Durbin, J.~Pecoriello, C.~McCaffery, D.~Feny{\"o}, J.~Blakemore, and
+  J.~Grifo.
+\newblock Artificial intelligence using static and time-lapse embryo images: a
+  review of the current state and applications for embryo transfer outcome
+  prediction.
+\newblock {\em Reproductive BioMedicine Online}, 54(2):106081, 2026.
+\newblock Online ahead of print; issue 54(2), 2027.
+
+\bibitem{neu2026}
+N.~Neu, T.~Ebner, J.~Primus, R.~Zefferer, B.~Schenkenfelder, M.~Brunbauer, and
+  F.~Kromp.
+\newblock {InVitroVision}: a multi-modal {AI} model for automated description
+  of embryo development using natural language.
+\newblock arXiv:2604.21061, 2026.
+
+\bibitem{zhang2024}
+Y.~Zhang, A.~Unell, X.~Wang, D.~Ghosh, Y.~Su, L.~Schmidt, and S.~Yeung-Levy.
+\newblock Why are visually-grounded language models bad at image
+  classification?
+\newblock arXiv:2405.18415, 2024.
+
+\bibitem{shahgir2026}
+H.~S. Shahgir, X.~Chen, Y.~Fu, E.~Shayegani, N.~Abu-Ghazaleh,
+  Y.~Kementchedjhieva, and Y.~Dong.
+\newblock {VLMs} need words: vision language models ignore visual detail in
+  favor of semantic anchors.
+\newblock arXiv:2604.02486, 2026.
+
+\bibitem{fisher2025}
+G.~Fisher.
+\newblock Vision-language foundation models do not transfer to medical imaging
+  classification: a negative result on chest {X}-ray diagnosis.
+\newblock medRxiv, 2025.
+
+\bibitem{kodali2025}
+R.~Kodali, V.~R. Dhulipalla, V.~S.~K. Tatavarty, M.~Nadakuditi,
+  B.~Thiruveedhula, S.~Gunnam, D.~P. Bavirisetti, and G.~P. Reddy.
+\newblock Interpretation of deep learning model in embryo selection for in
+  vitro fertilization ({IVF}) treatment.
+\newblock arXiv:2506.06680, 2025.
+
+\bibitem{angabini2026}
+N.~Khoshk~Angabini, M.~Tajgardan, M.~Madhavan, Z.~Asghari~Varzaneh,
+  R.~Khoshkangini, and T.~Ebner.
+\newblock Multitasking embedding for embryo blastocyst grading prediction
+  ({MEmEBG}).
+\newblock arXiv:2604.13217, 2026.
+
+\bibitem{li2022blip}
+J.~Li, D.~Li, C.~Xiong, and S.~Hoi.
+\newblock {BLIP}: bootstrapping language-image pre-training for unified
+  vision-language understanding and generation.
+\newblock In {\em Proceedings of ICML}, 2022.
+\newblock arXiv:2201.12086.
+
+\bibitem{shim2026}
+V.~J. Shim, K.~S. Ahn, S.~Y. Heo, M.~R. Lee, N.~Ahn, and S.~Roh.
+\newblock Explainable {AI} consensus for grading human blastocysts and
+  blastoids.
+\newblock {\em Reproduction and Fertility}, 7:RAF260050, 2026.
+
+\bibitem{leon2025}
+A.~Le{\'o}n, I.~Aguilar, and O.~Paredes.
+\newblock Enhancing embryo image interpretability through language models.
+\newblock {\em Research in Computing Science}, 154(7), 2025.
+
+\bibitem{nicholson2026}
+J.~Nicholson.
+\newblock {AI} in embryology: expanding beyond embryo selection ({ESHRE} 2026
+  congress review).
+\newblock {\em EMJ Reproductive Health}, 12(1):33--36, 2026.
+
+\bibitem{guo2026mca}
+Wei Guo, Shengjian Wang, Guodong Zhang, Chi Dong, Shuailin You, Yundi Cui, and
+  Wenyan Jiang.
+\newblock Explainable embryo grading based on multi-level concept alignment
+  without explicit labels.
+\newblock {\em Biomedical Signal Processing and Control}, 112:108932, 2026.
+
+\bibitem{kim2024finer}
+J.~Kim and H.~Ji.
+\newblock Finer: investigating and enhancing fine-grained visual concept
+  recognition in large vision language models.
+\newblock arXiv:2402.16315, 2024.
+
+\bibitem{tong2025}
+R.~Tong, J.~Liu, T.~Wang, X.~Hu, S.~Liu, L.~Wang, and J.~Xu.
+\newblock Does bigger mean better? {C}omparative analysis of {CNNs} and
+  biomedical vision language models in medical diagnosis.
+\newblock arXiv:2510.00411, 2025.
+
+\bibitem{raval2026}
+M.~Raval, T.~Pandit, and D.~Upadhyay.
+\newblock {LLM} is not all you need: a systematic evaluation of {ML} vs.
+  foundation models for text and image based medical classification.
+\newblock arXiv:2601.16549, 2026.
+
+\bibitem{kapoor2023}
+S.~Kapoor and A.~Narayanan.
+\newblock Leakage and the reproducibility crisis in machine-learning-based
+  science.
+\newblock {\em Patterns}, 4(9):100804, 2023.
+
+\bibitem{northcutt2021}
+C.~G. Northcutt, L.~Jiang, and I.~L. Chuang.
+\newblock Confident learning: estimating uncertainty in dataset labels.
+\newblock {\em Journal of Artificial Intelligence Research}, 70:1373--1411,
+  2021.
+
+\bibitem{thirumalaraju2026}
+P.~Thirumalaraju, M.~K. Kanakasabapathy, H.~Kandula, T.~Kandula, A.~V.~R.
+  Katkuri, C.~Cipriano, J.~E. Malmsten, N.~Zaninovic, C.~L. Bormann, and
+  H.~Shafiee.
+\newblock Stability and reliability of artificial intelligence models in embryo
+  selection for in vitro fertilization.
+\newblock {\em Fertility and Sterility}, 125(2):277--286, 2026.
+
+\bibitem{liu2022convnext}
+Z.~Liu, H.~Mao, C.-Y. Wu, C.~Feichtenhofer, T.~Darrell, and S.~Xie.
+\newblock A {ConvNet} for the 2020s.
+\newblock In {\em Proceedings of CVPR}, 2022.
+
+\bibitem{bai2025qwen}
+S.~Bai et~al.
+\newblock {Qwen2.5-VL} technical report.
+\newblock arXiv:2502.13923, 2025.
+
+\bibitem{hu2022lora}
+E.~J. Hu, Y.~Shen, P.~Wallis, et~al.
+\newblock {LoRA}: low-rank adaptation of large language models.
+\newblock In {\em Proceedings of ICLR}, 2022.
+
+\bibitem{guo2017}
+C.~Guo, G.~Pleiss, Y.~Sun, and K.~Q. Weinberger.
+\newblock On calibration of modern neural networks.
+\newblock In {\em Proceedings of ICML}, 2017.
+
+\bibitem{romano2020}
+Y.~Romano, M.~Sesia, and E.~J. Cand{\`e}s.
+\newblock Classification with valid and adaptive coverage.
+\newblock In {\em Advances in NeurIPS}, 2020.
+
+\bibitem{geifman2017}
+Y.~Geifman and R.~El-Yaniv.
+\newblock Selective classification for deep neural networks.
+\newblock In {\em Advances in NeurIPS}, 2017.
+
+\bibitem{cohen1968}
+J.~Cohen.
+\newblock Weighted kappa: nominal scale agreement with provision for scaled
+  disagreement or partial credit.
+\newblock {\em Psychological Bulletin}, 70(4):213--220, 1968.
+
+\end{thebibliography}

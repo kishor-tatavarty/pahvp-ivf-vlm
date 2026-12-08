@@ -37,6 +37,8 @@ ap.add_argument("--size", type=int, default=320)
 ap.add_argument("--bs", type=int, default=32)
 ap.add_argument("--lr", type=float, default=1e-4)
 ap.add_argument("--workers", type=int, default=8)
+ap.add_argument("--arch", default="convnext", choices=["convnext", "cnnlstm"],
+                help="convnext = ConvNeXt-Tiny (paper 1); cnnlstm = the CNN-LSTM of Kodali et al. 2025, trained from scratch")
 args = ap.parse_args()
 dev = "cuda" if torch.cuda.is_available() else "cpu"
 
@@ -72,6 +74,37 @@ class DS(Dataset):
         name = self.df.Image[i]
         img = Image.open(IMG_DIR / name).convert("RGB")
         return self.tf(img), {h: self.y[h][i] for h in HEADS}
+
+def conv_bn(cin, cout, k=3):
+    return [nn.Conv2d(cin, cout, k, padding=k // 2), nn.BatchNorm2d(cout), nn.ReLU(inplace=True)]
+
+class CNNLSTM(nn.Module):
+    """CNN-LSTM following Table 2 of Kodali et al. (arXiv:2506.06680): 13 conv layers
+    (32/64 filters, BN + ReLU), max/avg pooling, 40% dropout, an LSTM with 128 hidden units
+    reading the final feature map row by row, then two fully connected layers.
+    Extended from one binary head to the three Gardner heads used here."""
+    def __init__(self):
+        super().__init__()
+        L = conv_bn(3, 32)                                          # 1
+        L += conv_bn(32, 64) + conv_bn(64, 64) + conv_bn(64, 64) + conv_bn(64, 64)   # 2-5
+        L += conv_bn(64, 32) + conv_bn(32, 32) + conv_bn(32, 32) + conv_bn(32, 32)       # 6-9
+        L += [nn.MaxPool2d(3, 2, 1)]
+        L += conv_bn(32, 64) + conv_bn(64, 64)                      # 10-11
+        L += [nn.MaxPool2d(5, 2, 2)]
+        L += conv_bn(64, 64) + conv_bn(64, 32)                      # 12-13
+        L += [nn.AvgPool2d(5, 2, 2)]
+        self.features = nn.Sequential(nn.MaxPool2d(2, 2), *L)   # extra stem pool keeps memory sane at 224-320 px
+        self.drop = nn.Dropout(0.4)
+        self.lstm = nn.LSTM(32 * 8, 128, batch_first=True)
+        self.pool_w = nn.AdaptiveAvgPool2d((None, 8))
+        self.fc = nn.Sequential(nn.Linear(128, 128), nn.ReLU(inplace=True))
+        self.heads = nn.ModuleDict({h: nn.Linear(128, k) for h, k in HEADS.items()})
+    def forward(self, x):
+        f = self.drop(self.pool_w(self.features(x)))           # B x 32 x H x 8
+        seq = f.permute(0, 2, 1, 3).flatten(2)                 # B x H x 256: one step per feature-map row
+        _, (h, _) = self.lstm(seq)
+        z = self.fc(h[-1])
+        return {k: self.heads[k](z) for k in HEADS}
 
 class Net(nn.Module):
     def __init__(self):
@@ -115,7 +148,7 @@ def score(df, logits):
     return r
 
 def run(arm, seed):
-    out = BASE / "runs" / f"{arm}_seed{seed}"
+    out = BASE / "runs" / (f"{arm}_seed{seed}" + ("" if args.arch == "convnext" else f"_{args.arch}"))
     if (out / "metrics.json").exists():
         print(f"skip {arm}_seed{seed} (done)"); return
     out.mkdir(parents=True, exist_ok=True)
@@ -134,9 +167,14 @@ def run(arm, seed):
         w = (1 / np.sqrt(cnt)); w = w / w.mean()
         crit[h] = nn.CrossEntropyLoss(weight=torch.tensor(w, dtype=torch.float32, device=dev), ignore_index=-1)
 
-    model = Net().to(dev)
-    opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.05)
-    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=args.epochs)
+    if args.arch == "cnnlstm":   # settings from the original paper: Adam 1e-3, step decay every 5 epochs
+        model = CNNLSTM().to(dev)
+        opt = torch.optim.Adam(model.parameters(), lr=1e-3)
+        sched = torch.optim.lr_scheduler.StepLR(opt, step_size=5, gamma=0.5)
+    else:
+        model = Net().to(dev)
+        opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.05)
+        sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=args.epochs)
     best, bad, t0 = -1, 0, time.time()
     for ep in range(args.epochs):
         model.train(); tot = 0
@@ -167,7 +205,7 @@ def run(arm, seed):
         if r == "test":
             met = score(parts["test"], lg)
     pd.concat(rows).to_csv(out / "preds.csv", index=False)
-    met.update(arm=arm, seed=seed, best_val_f1=best, n_train=len(parts["train"]), minutes=round((time.time()-t0)/60, 1))
+    met.update(arm=arm, seed=seed, arch=args.arch, best_val_f1=best, n_train=len(parts["train"]), minutes=round((time.time()-t0)/60, 1))
     (out / "metrics.json").write_text(json.dumps(met, indent=2))
     print("TEST", json.dumps(met), flush=True)
 

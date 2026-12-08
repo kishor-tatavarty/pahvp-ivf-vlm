@@ -140,12 +140,15 @@ def stated_place(txt):
     s = txt.lower().split("(2)")[0]
     return {k for k, ws in WORDS.items() if any(re.search(rf"\b{w}\b", s) for w in ws)}
 def place_match(stated, true):
+    """the stated vertical and horizontal position must both agree with the segmented ICM centroid;
+    'centre' alone claims the middle on any axis not otherwise named"""
     if not stated or true is None:
         return np.nan
     v, hz = true
-    ok_v = not ({"upper", "lower"} & stated) or v in stated or (v == "middle" and "centre" in stated)
-    ok_h = not ({"left", "right"} & stated) or hz in stated or (hz == "centre" and "centre" in stated)
-    return float(ok_v and ok_h)
+    cv = "upper" if "upper" in stated else "lower" if "lower" in stated else "middle" if "centre" in stated else None
+    ch = "left" if "left" in stated else "right" if "right" in stated else "centre" if "centre" in stated else None
+    checks = [x == y for x, y in [(cv, v), (ch, hz)] if x is not None]
+    return float(all(checks)) if checks else np.nan
 
 split = pd.read_csv(BASE / "splits/B_seed0.csv", dtype=str, keep_default_na=False)
 gold = split[split.role == "test"].reset_index(drop=True)
@@ -195,6 +198,12 @@ print("\n== VLM deletion AUC (lower = more faithful)")
 print(F_.pivot_table(index="head", columns="method", values="auc").round(3).to_string())
 if "icm_place_match" in R_:
     g = R_[R_.icm_gold.isin(["0", "1", "2"])]
+    base = (g.icm_true_place == "middle centre").mean()          # what always answering "centre" would score
+    first = g.reason.str.split(r"\(2\)").str[0].str.lower().str.replace(r"[^a-z ]", "", regex=True).str.split().str[:12].str.join(" ")
     print(f"\n== Written reasons (ICM-gradable images, n={len(g)}): location stated in {g.icm_stated.ne('').mean():.0%}; "
-          f"stated location matches segmented ICM in {g.icm_place_match.mean():.0%} of those")
+          f"stated location matches segmented ICM in {g.icm_place_match.mean():.0%} of those "
+          f"(baseline: always saying 'centre' would match {base:.0%})")
+    print("stated locations:", g.icm_stated.value_counts().to_dict())
+    print(f"repetition: {first.nunique()} distinct opening phrases (first 12 words of the ICM sentence) across {len(g)} images; "
+          f"most common used {first.value_counts().iloc[0]} times")
     print(g[["image", "answer", "reason"]].head(5).to_string(index=False))

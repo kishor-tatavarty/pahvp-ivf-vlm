@@ -4,7 +4,7 @@ Combines the saved explanation maps (explain.py, 40x40) with the predicted regio
 (segment.py, 320x320 -> 40x40 area fractions) for the 300 gold test images.
 
 Only images the gold panel graded A/B/C for that head are used (ND / NA excluded).
-Target region per head:  ICM head -> ICM,  TE head -> TE,  EXP head -> whole embryo (ZP+TE+ICM).
+Target region per head:  ICM head -> ICM,  TE head -> TE,  EXP head -> whole embryo (ZP+TE+ICM plus the enclosed blastocoel).
 Per image, head and method:
   energy    = share of the map's total weight that falls inside the target region
   area      = share of the image the region occupies (what a uniform/random map would get)
@@ -37,7 +37,11 @@ k = M.shape[1] // G
 def frac(cls):                                   # N x 40 x 40 share of each cell in the class set
     m = np.isin(M, cls).astype(np.float32)
     return m.reshape(len(m), G, k, G, k).mean((2, 4))
-REG = {"ICM": frac([3]), "TE": frac([2]), "EXP": frac([1, 2, 3])}
+from scipy.ndimage import binary_fill_holes
+def embryo_frac():                               # whole embryo = ZP+TE+ICM with the enclosed blastocoel filled in
+    m = np.stack([binary_fill_holes(np.isin(x, [1, 2, 3])) for x in M]).astype(np.float32)
+    return m.reshape(len(m), G, k, G, k).mean((2, 4))
+REG = {"ICM": frac([3]), "TE": frac([2]), "EXP": embryo_frac()}
 OTHER = {"ICM": REG["TE"], "TE": REG["ICM"]}
 seg_idx = {n: i for i, n in enumerate(seg_names)}
 # ICM and TE are only meaningful where the gold panel could grade them (A/B/C = 0/1/2; ND = 3, NA = blank).

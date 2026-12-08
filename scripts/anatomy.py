@@ -14,7 +14,7 @@ Per image, head and method:
 Summaries: mean with a 95% bootstrap CI over images, per model, method and head;
 and seed-to-seed stability of each model's maps (mean Spearman correlation between seeds).
 
-Usage:  python scripts/anatomy.py --models convnext,cnnlstm --seeds 0,1,2,3,4
+Usage:  python scripts/anatomy.py   (the VLM map, from explain_vlm.py, is grad x input stored as "gradcam")
 Output: $PAHVP_IVF_ROOT/explain/anatomy_per_image.csv, anatomy_summary.csv, stability.csv
 """
 import os, argparse
@@ -22,7 +22,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 
 ap = argparse.ArgumentParser()
-ap.add_argument("--models", default="convnext,cnnlstm")
+ap.add_argument("--models", default="convnext,cnnlstm,vlm")
 ap.add_argument("--seeds", default="0,1,2,3,4")
 ap.add_argument("--boot", type=int, default=2000)
 args = ap.parse_args()
@@ -66,9 +66,13 @@ for kind in args.models.split(","):
     for seed in [int(s) for s in args.seeds.split(",")]:
         f = EX / f"maps_{kind}_s{seed}.npz"
         if not f.exists():
-            print("missing", f); continue
+            if not (kind == "vlm" and seed > 0):
+                print("missing", f)
+            continue
         z = np.load(f); names = list(z["images"]); ix = np.array([seg_idx[n] for n in names])
         for meth in ["gradcam", "lime"]:
+            if f"{meth}_EXP" not in z.files:
+                continue
             for h in HEADS:
                 A = z[f"{meth}_{h}"].astype(np.float32)                 # N x 40 x 40
                 maps_by[(kind, meth, h, seed)] = (names, A)

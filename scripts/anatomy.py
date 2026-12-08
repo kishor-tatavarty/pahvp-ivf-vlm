@@ -3,6 +3,7 @@
 Combines the saved explanation maps (explain.py, 40x40) with the predicted region masks
 (segment.py, 320x320 -> 40x40 area fractions) for the 300 gold test images.
 
+Only images the gold panel graded A/B/C for that head are used (ND / NA excluded).
 Target region per head:  ICM head -> ICM,  TE head -> TE,  EXP head -> whole embryo (ZP+TE+ICM).
 Per image, head and method:
   energy    = share of the map's total weight that falls inside the target region
@@ -39,6 +40,15 @@ def frac(cls):                                   # N x 40 x 40 share of each cel
 REG = {"ICM": frac([3]), "TE": frac([2]), "EXP": frac([1, 2, 3])}
 OTHER = {"ICM": REG["TE"], "TE": REG["ICM"]}
 seg_idx = {n: i for i, n in enumerate(seg_names)}
+# ICM and TE are only meaningful where the gold panel could grade them (A/B/C = 0/1/2; ND = 3, NA = blank).
+# On early/compact embryos the panel says ND and the segmentation is unreliable too, so those are excluded.
+split = pd.read_csv(BASE / "splits" / "B_seed0.csv", dtype=str, keep_default_na=False)
+gold = split[split.role == "test"].set_index("Image")
+def gradable(n, h):
+    if h == "EXP":
+        return True
+    v = str(gold.at[n, h]).strip()
+    return v in {"0", "1", "2", "0.0", "1.0", "2.0"}
 
 def boot_ci(x, rng):
     x = np.asarray(x, float); x = x[~np.isnan(x)]
@@ -66,6 +76,8 @@ for kind in args.models.split(","):
                 pointing = R.reshape(len(R), -1)[np.arange(len(R)), peak] > 0.5
                 cross = (A * OTHER[h][ix]).sum((1, 2)) / tot if h in OTHER else np.full(len(A), np.nan)
                 for i, n in enumerate(names):
+                    if not gradable(n, h):
+                        continue
                     rows.append(dict(image=n, model=kind, seed=seed, method=meth, head=h,
                                      energy=energy[i], area=area[i],
                                      enrich=energy[i] / area[i] if area[i] > 0 else np.nan,

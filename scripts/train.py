@@ -217,6 +217,7 @@ if __name__ == "__main__":
     ms = [json.loads(p.read_text()) for p in (BASE / "runs").glob("*/metrics.json")]
     if ms:
         t = pd.DataFrame(ms)
+        t["arch"] = t["arch"].fillna("convnext") if "arch" in t else "convnext"
         cols = [c for c in t.columns if c.endswith("_f1") or c.endswith("_acc")]
-        print("\n== SUMMARY (mean ± sd over seeds)")
-        print(t.groupby("arm")[cols].agg(["mean", "std"]).round(3).T.to_string())
+        print("\n== SUMMARY (mean ± sd over seeds, by arch and arm)")
+        print(t.groupby(["arch", "arm"])[cols].agg(["mean", "std"]).round(3).T.to_string())

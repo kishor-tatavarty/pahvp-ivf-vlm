@@ -1,0 +1,28 @@
+== POOL
+silver images: 2044 | patients: 802
+test images: 300 | patients: 249
+leaked silver images (patient also in test): 629 from 200 patients
+clean silver images: 1415 from 602 patients
+
+== ARMS
+A_seed0: images=2044 (train=1432, val=313, calib=299) | leaked images=629 | patients shared with test=200
+B_seed0: images=1415 (train=975, val=211, calib=229) | leaked images=0 | patients shared with test=0
+C_seed0: images=1417 (train=1007, val=203, calib=207) | leaked images=629 | patients shared with test=200
+A_seed1: images=2044 (train=1451, val=265, calib=328) | leaked images=629 | patients shared with test=200
+B_seed1: images=1415 (train=1030, val=188, calib=197) | leaked images=0 | patients shared with test=0
+C_seed1: images=1416 (train=999, val=216, calib=201) | leaked images=629 | patients shared with test=200
+A_seed2: images=2044 (train=1414, val=319, calib=311) | leaked images=629 | patients shared with test=200
+B_seed2: images=1415 (train=1001, val=240, calib=174) | leaked images=0 | patients shared with test=0
+C_seed2: images=1416 (train=1012, val=182, calib=222) | leaked images=629 | patients shared with test=200
+A_seed3: images=2044 (train=1470, val=267, calib=307) | leaked images=629 | patients shared with test=200
+B_seed3: images=1415 (train=991, val=213, calib=211) | leaked images=0 | patients shared with test=0
+C_seed3: images=1419 (train=1016, val=193, calib=210) | leaked images=629 | patients shared with test=200
+A_seed4: images=2044 (train=1419, val=322, calib=303) | leaked images=629 | patients shared with test=200
+B_seed4: images=1415 (train=963, val=251, calib=201) | leaked images=0 | patients shared with test=0
+C_seed4: images=1415 (train=985, val=216, calib=214) | leaked images=629 | patients shared with test=200
+
+== CLASS DISTRIBUTION (seed 0 pools)
+A {'EXP': {'0': 197, '1': 194, '2': 429, '3': 1081, '4': 143}, 'ICM': {'0': 1305, '1': 332, '2': 16, '3': 391}, 'TE': {'0': 1081, '1': 525, '2': 47, '3': 391}}
+B {'EXP': {'0': 141, '1': 140, '2': 284, '3': 746, '4': 104}, 'ICM': {'0': 900, '1': 224, '2': 10, '3': 281}, 'TE': {'0': 734, '1': 365, '2': 35, '3': 281}}
+C {'EXP': {'0': 138, '1': 133, '2': 319, '3': 731, '4': 96}, 'ICM': {'0': 897, '1': 236, '2': 13, '3': 271}, 'TE': {'0': 760, '1': 358, '2': 28, '3': 271}}
+TEST {'EXP': {'0': 23, '1': 31, '2': 86, '3': 153, '4': 5, 'NA': 2}, 'ICM': {'0': 153, '1': 68, '2': 17, 'NA': 8, 'ND': 54}, 'TE': {'0': 122, '1': 82, '2': 30, 'NA': 12, 'ND': 54}}

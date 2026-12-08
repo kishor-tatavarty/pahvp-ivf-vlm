@@ -52,7 +52,7 @@ This overwrites `results/predictions/bootstrap_ci.csv` with the same numbers.
 
 ### Splits
 
-`splits/A_seed0.csv` lists every image with its role (train, val, calib, test) for arm A, seed 0; `splits/gold_folds.csv` gives the patient-grouped 5-fold assignment of the 300 gold images. For every arm and seed, the val, calib and test images are also recorded in `results/cnn_runs/<arm>_seed<k>/preds.csv`. `scripts/make_splits.py` regenerates all splits deterministically from the dataset. *The remaining split files for all arms and seeds will be added here.*
+`splits/` holds every split used in the paper: `{A,B,C}_seed{0-4}.csv` list each image with its role (train, val, calib, test) for the three training arms (A leaky, B clean, C size-matched) and five seeds; `gold_folds.csv` gives the patient-grouped 5-fold assignment of the 300 gold images; `split_report.txt` summarises pool sizes and patient overlap. The VLM runs and the matched comparison use `B_seed0.csv` (975 training images). `scripts/make_splits.py` regenerates them from the dataset.
 
 ### Trained weights
 

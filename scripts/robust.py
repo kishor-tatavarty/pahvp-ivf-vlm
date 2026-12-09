@@ -87,7 +87,7 @@ for (kind, meth, h), lst in sorted(maps.items()):
     m, lo, hi = boot(e)
     rowsA.append(dict(model=kind, method=meth, head=h, n=len(e), n_seeds=len(lst),
                       energy=m, energy_lo=lo, energy_hi=hi, area=area.mean(),
-                      ratio_of_means=e.mean() / area.mean(), mean_of_ratios=np.mean(e / np.where(area > 0, area, np.nan)),
+                      ratio_of_means=e.mean() / area.mean(), mean_of_ratios=np.nanmean(e / np.where(area > 0, area, np.nan)),
                       centre_null=e_centre.mean(), embryo_centre_null=e_embc.mean(),
                       shuffle_null=null.mean(), shuffle_null_hi=np.percentile(null, 97.5),
                       p_vs_shuffle=(1 + (null >= e.mean()).sum()) / (1 + NPERM),

@@ -16,7 +16,7 @@ Output: $PAHVP_IVF_ROOT/explain/{regions.csv, shortcut.csv, arate.csv}
 import os
 from pathlib import Path
 import numpy as np, pandas as pd
-from scipy.ndimage import binary_fill_holes
+from skimage.morphology import convex_hull_image
 
 BASE = Path(os.environ.get("PAHVP_IVF_ROOT", "/workspace/pahvp-ivf")); EX = BASE / "explain"
 G = 40; HEADS = ["EXP", "ICM", "TE"]
@@ -30,7 +30,7 @@ GRADABLE = {"0", "1", "2"}
 # ---------- 1. regions
 S = np.load(BASE / "segment/kromp_masks.npz"); M = S["masks"]; sidx = {n: i for i, n in enumerate(S["images"])}
 k = M.shape[1] // G
-fill = np.stack([binary_fill_holes(np.isin(m, [1, 2, 3])) for m in M])
+fill = np.stack([convex_hull_image(np.isin(m, [1, 2, 3])) if np.isin(m, [1, 2, 3]).any() else np.zeros_like(m, bool) for m in M])  # whole embryo incl. cavity; hull also works when the embryo is cut off at the image edge
 REG = {"outside": ~fill, "ZP": M == 1, "TE": M == 2, "ICM": M == 3, "cavity": fill & (M == 0)}
 REG = {r: m.astype(np.float32).reshape(len(M), G, k, G, k).mean((2, 4)) for r, m in REG.items()}
 rows = []

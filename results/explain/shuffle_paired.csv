@@ -1,0 +1,11 @@
+model,method,head,n_images,n_patients,n_seeds,energy,shuffle_null,excess,lo,hi,p_one_sided
+cnnlstm,gradcam,ICM,238,200,5,0.149,0.122,0.027,0.018,0.035,0.000
+cnnlstm,gradcam,TE,234,198,5,0.132,0.118,0.014,0.005,0.023,0.000
+cnnlstm,lime,ICM,238,200,5,0.095,0.082,0.012,0.005,0.019,0.002
+cnnlstm,lime,TE,234,198,5,0.168,0.123,0.045,0.034,0.056,0.000
+convnext,gradcam,ICM,238,200,5,0.437,0.217,0.220,0.194,0.247,0.000
+convnext,gradcam,TE,234,198,5,0.114,0.121,-0.006,-0.016,0.003,0.904
+convnext,lime,ICM,238,200,5,0.282,0.177,0.106,0.087,0.122,0.000
+convnext,lime,TE,234,198,5,0.153,0.121,0.031,0.020,0.043,0.000
+vlm,gradxinput,ICM,238,200,1,0.176,0.137,0.040,0.029,0.050,0.000
+vlm,gradxinput,TE,234,198,1,0.113,0.106,0.007,-0.001,0.016,0.054

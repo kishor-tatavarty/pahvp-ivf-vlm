@@ -28,15 +28,6 @@ F.~Kromp, R.~Wagner, B.~Balaban, V.~Cottin, I.~Cuevas-Saiz, C.~Schachner,
   architectures for in vitro fertilization.
 \newblock {\em Scientific Data}, 10:271, 2023.
 
-\bibitem{durbin2027}
-C.~G. Durbin, J.~Pecoriello, C.~McCaffery, D.~Feny{\"o}, J.~Blakemore, and
-  J.~Grifo.
-\newblock Artificial intelligence using static and time-lapse embryo images: a
-  review of the current state and applications for embryo transfer outcome
-  prediction.
-\newblock {\em Reproductive BioMedicine Online}, 54(2):106081, 2026.
-\newblock Online ahead of print; issue 54(2), 2027.
-
 \bibitem{neu2026}
 N.~Neu, T.~Ebner, J.~Primus, R.~Zefferer, B.~Schenkenfelder, M.~Brunbauer, and
   F.~Kromp.
@@ -44,24 +35,19 @@ N.~Neu, T.~Ebner, J.~Primus, R.~Zefferer, B.~Schenkenfelder, M.~Brunbauer, and
   of embryo development using natural language.
 \newblock arXiv:2604.21061, 2026.
 
-\bibitem{zhang2024}
-Y.~Zhang, A.~Unell, X.~Wang, D.~Ghosh, Y.~Su, L.~Schmidt, and S.~Yeung-Levy.
-\newblock Why are visually-grounded language models bad at image
-  classification?
-\newblock arXiv:2405.18415, 2024.
+\bibitem{nauta2023}
+M.~Nauta, J.~Trienes, S.~Pathak, E.~Nguyen, M.~Peters, Y.~Schmitt,
+  J.~Schl{\"o}tterer, M.~van Keulen, and C.~Seifert.
+\newblock From anecdotal evidence to quantitative evaluation methods: A
+  systematic review on evaluating explainable {AI}.
+\newblock {\em ACM Computing Surveys}, 55(13s):295, 2023.
 
-\bibitem{shahgir2026}
-H.~S. Shahgir, X.~Chen, Y.~Fu, E.~Shayegani, N.~Abu-Ghazaleh,
-  Y.~Kementchedjhieva, and Y.~Dong.
-\newblock {VLMs} need words: vision language models ignore visual detail in
-  favor of semantic anchors.
-\newblock arXiv:2604.02486, 2026.
-
-\bibitem{fisher2025}
-G.~Fisher.
-\newblock Vision-language foundation models do not transfer to medical imaging
-  classification: a negative result on chest {X}-ray diagnosis.
-\newblock medRxiv, 2025.
+\bibitem{kim2019design}
+D.~W. Kim, H.~Y. Jang, K.~W. Kim, Y.~Shin, and S.~H. Park.
+\newblock Design characteristics of studies reporting the performance of
+  artificial intelligence algorithms for diagnostic analysis of medical images:
+  Results from recently published papers.
+\newblock {\em Korean Journal of Radiology}, 20(3):405--410, 2019.
 
 \bibitem{kodali2025}
 R.~Kodali, V.~R. Dhulipalla, V.~S.~K. Tatavarty, M.~Nadakuditi,
@@ -69,6 +55,28 @@ R.~Kodali, V.~R. Dhulipalla, V.~S.~K. Tatavarty, M.~Nadakuditi,
 \newblock Interpretation of deep learning model in embryo selection for in
   vitro fertilization ({IVF}) treatment.
 \newblock arXiv:2506.06680, 2025.
+
+\bibitem{kakulavarapu2026}
+R.~Kakulavarapu, E.~Delbarre, A.~Sharma, D.~Jahanlu, M.~A. Riegler, T.~B.
+  Haugen, M.~Iliceto, and M.~H. Stensen.
+\newblock Investigating discrepancies in accuracy, agreement and
+  interpretability for single-frame embryo classification tasks conducted by
+  embryologists and deep learning models.
+\newblock {\em Frontiers in Reproductive Health}, 8:1778326, 2026.
+
+\bibitem{shim2026}
+V.~J. Shim, K.~S. Ahn, S.~Y. Heo, M.~R. Lee, N.~Ahn, and S.~Roh.
+\newblock Explainable {AI} consensus for grading human blastocysts and
+  blastoids.
+\newblock {\em Reproduction and Fertility}, 7:RAF260050, 2026.
+
+\bibitem{bhandari2025blip}
+Mohan Bhandari, Smriti KC, Anam Afaq, and Loveleen Gaur.
+\newblock Vision language model for clinical decision support system.
+\newblock In {\em Proceedings of the International Conference on Innovation in
+  Computing, Science, Engineering and Technology (ICICSET)}, volume~2, pages
+  45--49, 2025.
+\newblock doi:10.65091/icicset.v2i1.11.
 
 \bibitem{angabini2026}
 N.~Khoshk~Angabini, M.~Tajgardan, M.~Madhavan, Z.~Asghari~Varzaneh,
@@ -83,12 +91,6 @@ J.~Li, D.~Li, C.~Xiong, and S.~Hoi.
   vision-language understanding and generation.
 \newblock In {\em Proceedings of ICML}, 2022.
 \newblock arXiv:2201.12086.
-
-\bibitem{shim2026}
-V.~J. Shim, K.~S. Ahn, S.~Y. Heo, M.~R. Lee, N.~Ahn, and S.~Roh.
-\newblock Explainable {AI} consensus for grading human blastocysts and
-  blastoids.
-\newblock {\em Reproduction and Fertility}, 7:RAF260050, 2026.
 
 \bibitem{leon2025}
 A.~Le{\'o}n, I.~Aguilar, and O.~Paredes.
@@ -108,11 +110,24 @@ Wei Guo, Shengjian Wang, Guodong Zhang, Chi Dong, Shuailin You, Yundi Cui, and
   without explicit labels.
 \newblock {\em Biomedical Signal Processing and Control}, 112:108932, 2026.
 
+\bibitem{zhang2024}
+Y.~Zhang, A.~Unell, X.~Wang, D.~Ghosh, Y.~Su, L.~Schmidt, and S.~Yeung-Levy.
+\newblock Why are visually-grounded language models bad at image
+  classification?
+\newblock arXiv:2405.18415, 2024.
+
 \bibitem{kim2024finer}
 J.~Kim and H.~Ji.
 \newblock Finer: investigating and enhancing fine-grained visual concept
   recognition in large vision language models.
 \newblock arXiv:2402.16315, 2024.
+
+\bibitem{shahgir2026}
+H.~S. Shahgir, X.~Chen, Y.~Fu, E.~Shayegani, N.~Abu-Ghazaleh,
+  Y.~Kementchedjhieva, and Y.~Dong.
+\newblock {VLMs} need words: vision language models ignore visual detail in
+  favor of semantic anchors.
+\newblock arXiv:2604.02486, 2026.
 
 \bibitem{tong2025}
 R.~Tong, J.~Liu, T.~Wang, X.~Hu, S.~Liu, L.~Wang, and J.~Xu.
@@ -125,6 +140,59 @@ M.~Raval, T.~Pandit, and D.~Upadhyay.
 \newblock {LLM} is not all you need: a systematic evaluation of {ML} vs.
   foundation models for text and image based medical classification.
 \newblock arXiv:2601.16549, 2026.
+
+\bibitem{fisher2025}
+G.~Fisher.
+\newblock Vision-language foundation models do not transfer to medical imaging
+  classification: a negative result on chest {X}-ray diagnosis.
+\newblock medRxiv, 2025.
+
+\bibitem{urcelay2023}
+L.~Urcelay, D.~Hinjos, P.~A. Martin-Torres, M.~Gonzalez, M.~Mendez,
+  S.~C{\'i}vico, S.~{\'A}lvarez-Napagao, and D.~Garcia-Gasulla.
+\newblock Exploring the role of explainability in {AI}-assisted embryo
+  selection.
+\newblock {\em arXiv preprint arXiv:2308.02534}, 2023.
+
+\bibitem{selvaraju2017}
+R.~R. Selvaraju, M.~Cogswell, A.~Das, R.~Vedantam, D.~Parikh, and D.~Batra.
+\newblock Grad-{CAM}: Visual explanations from deep networks via gradient-based
+  localization.
+\newblock In {\em Proceedings of the IEEE International Conference on Computer
+  Vision (ICCV)}, pages 618--626, 2017.
+
+\bibitem{ribeiro2016}
+M.~T. Ribeiro, S.~Singh, and C.~Guestrin.
+\newblock ``{W}hy should {I} trust you?'': Explaining the predictions of any
+  classifier.
+\newblock In {\em Proceedings of the 22nd ACM SIGKDD International Conference
+  on Knowledge Discovery and Data Mining}, pages 1135--1144, 2016.
+
+\bibitem{adebayo2018}
+J.~Adebayo, J.~Gilmer, M.~Muelly, I.~Goodfellow, M.~Hardt, and B.~Kim.
+\newblock Sanity checks for saliency maps.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~31, 2018.
+
+\bibitem{samek2017}
+W.~Samek, A.~Binder, G.~Montavon, S.~Lapuschkin, and K.-R. M{\"u}ller.
+\newblock Evaluating the visualization of what a deep neural network has
+  learned.
+\newblock {\em IEEE Transactions on Neural Networks and Learning Systems},
+  28(11):2660--2673, 2017.
+
+\bibitem{sadanandan2026}
+B.~Sadanandan and V.~Behzadan.
+\newblock Attention without grounding: Causal evaluation of visual explanations
+  in medical {VLMs}.
+\newblock {\em arXiv preprint arXiv:2607.18577}, 2026.
+
+\bibitem{moll2025}
+J.~Moll, M.~Graf, T.~Lemke, N.~Lenhart, D.~Truhn, J.-B. Delbrouck, J.~Pan,
+  D.~Rueckert, L.~C. Adams, and K.~K. Bressem.
+\newblock Evaluating reasoning faithfulness in medical vision-language models
+  using multimodal perturbations.
+\newblock {\em arXiv preprint arXiv:2510.11196}, 2025.
 
 \bibitem{kapoor2023}
 S.~Kapoor and A.~Narayanan.
@@ -146,6 +214,15 @@ P.~Thirumalaraju, M.~K. Kanakasabapathy, H.~Kandula, T.~Kandula, A.~V.~R.
   selection for in vitro fertilization.
 \newblock {\em Fertility and Sterility}, 125(2):277--286, 2026.
 
+\bibitem{durbin2027}
+C.~G. Durbin, J.~Pecoriello, C.~McCaffery, D.~Feny{\"o}, J.~Blakemore, and
+  J.~Grifo.
+\newblock Artificial intelligence using static and time-lapse embryo images: a
+  review of the current state and applications for embryo transfer outcome
+  prediction.
+\newblock {\em Reproductive BioMedicine Online}, 54(2):106081, 2026.
+\newblock Online ahead of print; issue 54(2), 2027.
+
 \bibitem{liu2022convnext}
 Z.~Liu, H.~Mao, C.-Y. Wu, C.~Feichtenhofer, T.~Darrell, and S.~Xie.
 \newblock A {ConvNet} for the 2020s.
@@ -161,6 +238,35 @@ E.~J. Hu, Y.~Shen, P.~Wallis, et~al.
 \newblock {LoRA}: low-rank adaptation of large language models.
 \newblock In {\em Proceedings of ICLR}, 2022.
 
+\bibitem{achanta2012}
+R.~Achanta, A.~Shaji, K.~Smith, A.~Lucchi, P.~Fua, and S.~S{\"u}sstrunk.
+\newblock {SLIC} superpixels compared to state-of-the-art superpixel methods.
+\newblock {\em IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  34(11):2274--2282, 2012.
+
+\bibitem{shrikumar2016}
+A.~Shrikumar, P.~Greenside, A.~Shcherbina, and A.~Kundaje.
+\newblock Not just a black box: Learning important features through propagating
+  activation differences.
+\newblock {\em arXiv preprint arXiv:1605.01713}, 2016.
+
+\bibitem{saeedi2017}
+P.~Saeedi, D.~Yee, J.~Au, and J.~Havelock.
+\newblock Automatic identification of human blastocyst components via texture.
+\newblock {\em IEEE Transactions on Biomedical Engineering}, 64(12):2968--2978,
+  2017.
+
+\bibitem{chen2017deeplab}
+L.-C. Chen, G.~Papandreou, F.~Schroff, and H.~Adam.
+\newblock Rethinking atrous convolution for semantic image segmentation.
+\newblock {\em arXiv preprint arXiv:1706.05587}, 2017.
+
+\bibitem{cohen1968}
+J.~Cohen.
+\newblock Weighted kappa: nominal scale agreement with provision for scaled
+  disagreement or partial credit.
+\newblock {\em Psychological Bulletin}, 70(4):213--220, 1968.
+
 \bibitem{guo2017}
 C.~Guo, G.~Pleiss, Y.~Sun, and K.~Q. Weinberger.
 \newblock On calibration of modern neural networks.
@@ -175,11 +281,5 @@ Y.~Romano, M.~Sesia, and E.~J. Cand{\`e}s.
 Y.~Geifman and R.~El-Yaniv.
 \newblock Selective classification for deep neural networks.
 \newblock In {\em Advances in NeurIPS}, 2017.
-
-\bibitem{cohen1968}
-J.~Cohen.
-\newblock Weighted kappa: nominal scale agreement with provision for scaled
-  disagreement or partial credit.
-\newblock {\em Psychological Bulletin}, 70(4):213--220, 1968.
 
 \end{thebibliography}

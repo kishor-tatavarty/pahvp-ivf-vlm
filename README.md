@@ -1,10 +1,10 @@
-# Consistency Is Not Correctness: CNNs vs Vision–Language Models for Gardner Blastocyst Grading
+# Consistency Is Not Correctness: Grading Agreement and Explanation Grounding in CNNs and Vision–Language Models for Gardner Blastocyst Grading
 
 Code, splits, predictions and evaluation outputs for the paper:
 
-> V. S. Kishor Tatavarty. *Consistency Is Not Correctness: Benchmarking CNNs and Vision–Language Models for Gardner Blastocyst Grading.* arXiv preprint, 2026. (arXiv link to be added)
+> V. S. Kishor Tatavarty. *Consistency Is Not Correctness: Benchmarking Grading Agreement and Explanation Grounding in CNNs and Vision–Language Models for Gardner Blastocyst Grading.* arXiv preprint, 2026. (arXiv link to be added)
 
-We compare a ConvNeXt-Tiny CNN with a LoRA-fine-tuned Qwen2.5-VL (7B and 32B) on per-criterion Gardner grading (expansion, ICM, TE) using the public Kromp dataset. Both models learn from the same single-embryologist "silver" labels and are scored by agreement with an expert-panel consensus on the same 300 "gold" test images. "Correct" throughout means agreement with that panel consensus, not biological truth.
+We compare a ConvNeXt-Tiny CNN, a re-implemented CNN–LSTM (Kodali et al., arXiv:2506.06680) and a LoRA-fine-tuned Qwen2.5-VL (7B and 32B) on per-criterion Gardner grading (expansion, ICM, TE) using the public Kromp dataset. All models learn from the same single-embryologist "silver" labels and are scored by agreement with an expert-panel consensus on the same 300 "gold" test images. "Correct" throughout means agreement with that panel consensus, not biological truth.
 
 The paper (PDF and LaTeX source) is in [`paper/`](paper/).
 
@@ -17,6 +17,7 @@ Primary benchmark: silver training, untouched gold test set. Mean over seeds; κ
 | CNN ConvNeXt-T | 5 | 0.815 | 0.729 | 0.680 | 0.342 | 0.551 |
 | VLM Qwen2.5-VL-7B | 3 | 0.699 | 0.610 | 0.523 | 0.068 | 0.110 |
 | VLM Qwen2.5-VL-32B | 1 | 0.718 | 0.613 | 0.528 | 0.046 | 0.118 |
+| CNN–LSTM (re-implemented) | 5 | 0.721 | 0.647 | 0.557 | 0.000 | 0.007 |
 
 Matched comparison on the identical seed-0 training images (975 images): CNN ICM κ 0.40, VLM ICM κ −0.00.
 
@@ -29,6 +30,16 @@ What the experiments show:
 - **Second opinion.** For ICM and TE, referring VLM–CNN disagreements sent fewer CNN errors to review than a confidence threshold at the same review rate.
 - **Patient overlap.** Three training arms with different train–test patient overlap gave similar CNN macro-F1 (0.612–0.616). Patient IDs were inferred from filenames and this comparison has no interval, so it does not show that overlap has no effect.
 
+### Where the models look (explanation study)
+
+ICM and TE were located on the gold images with a DeepLabV3 model trained on the independent Saeedi et al. (2017) masks (held-out IoU: ICM 0.81, TE 0.75). All intervals are patient-clustered and paired.
+
+- **The CNN's ICM grade depends on the ICM.** Its Grad-CAM put 0.45 of its weight on the ICM, 0.22 above a location-matched shuffle null (95% CI 0.19–0.25; the primary test). Blurring the ICM lowered its confidence 0.17 more than blurring an equal-area region of the same embryo (0.15–0.20).
+- **The VLM's ICM map was weakly grounded and not faithful.** Excess over the null was 0.04; it did not beat an embryo-centred Gaussian, and its lowest-ranked pixels mattered more than its highest-ranked ones. Its outputs were image-conditioned (a grey image changed them), but enlarging the ICM did not help.
+- **TE grounding was weak for every model.** The CNN's TE Grad-CAM did not beat the null; other TE maps exceeded it by at most 0.05.
+- **The CNN–LSTM's maps did not follow the ICM**, and it graded almost every expanded embryo ICM A.
+- **Rationales.** The base VLM, told the grade, located the ICM correctly as often as always answering "centre" (51% vs 52%).
+
 ## Repository layout
 
 ```
@@ -39,6 +50,8 @@ splits/                split files (see "Splits")
 results/predictions/   per-image predictions on the 300 gold images: CNN (all modes, seeds) and every VLM run
 results/cnn_runs/      per-run CNN predictions and metrics for leakage arms A, B, C x 5 seeds
 results/tables/        summary tables, bootstrap CIs, probe results, second-opinion results
+results/explain/       explanation study: per-image anatomy, deletion, shuffle-null, VLM probe and rationale results
+results/segment/       segmentation IoU on held-out Saeedi images
 ```
 
 ### Reproduce the paper's statistics without a GPU
@@ -65,7 +78,7 @@ LoRA adapters for every VLM run (19 adapters) and the 15 CNN checkpoints (arms A
 
 ## Data
 
-The images and labels are from Kromp et al., *Scientific Data* 10:271 (2023), [doi:10.1038/s41597-023-02182-3](https://doi.org/10.1038/s41597-023-02182-3). No images are redistributed here. The prediction files include the dataset's labels next to each prediction for convenience; those labels belong to the dataset authors and remain under the dataset's terms.
+The images and labels are from Kromp et al., *Scientific Data* 10:271 (2023), [doi:10.1038/s41597-023-02182-3](https://doi.org/10.1038/s41597-023-02182-3). No images are redistributed here. The ICM/TE segmentation model was trained on the blastocyst dataset of Saeedi et al., *Automatic identification of human blastocyst components via texture*, IEEE TBME 64(12), 2017, obtained from the authors; that dataset is not redistributed and should be requested from them. The prediction files include the dataset's labels next to each prediction for convenience; those labels belong to the dataset authors and remain under the dataset's terms.
 
 To rerun the experiments, download the dataset and set one environment variable pointing to a working folder:
 
@@ -98,6 +111,14 @@ We used one NVIDIA H100 (80 GB) for the VLM runs and an A40 for the CNN runs. Th
 | 9 | `linear_probe.py`, `quick_probe.py` | Linear probes on frozen Qwen2.5-VL and ConvNeXt features |
 | 10 | `goldcv_summary.py` | Summary table: accuracy, macro-F1, quadratic-weighted κ, A-rate |
 | 11 | `bootstrap_ci.py` | Patient-clustered bootstrap 95% CIs, matched seed-0 comparison, second-opinion statistics |
+| 12 | `train.py --arch cnnlstm` | CNN–LSTM re-implementation, arm B x 5 seeds |
+| 13 | `explain.py`, `explain_blur.py` | Grad-CAM and LIME maps, deletion curves (mean and blur fill) |
+| 14 | `segment.py` | DeepLabV3 trained on Saeedi et al. masks, applied to the gold images |
+| 15 | `anatomy.py`, `robust.py`, `shuffle_paired.py` | Energy, pointing, centre/embryo-centre/shuffle nulls, paired patient-clustered tests, expansion association |
+| 16 | `deletion2.py` | Region vs equal-area control deletion, matched 20% pixel deletion |
+| 17 | `explain_vlm.py`, `vlm_probe.py`, `diagnose.py` | VLM gradient maps, blank/zoom probes, rationale location test |
+| 18 | `finalize.py` | CNN-LSTM κ per seed, heat-map figure |
+| — | `export_app.py`, `push_app_assets.sh` | Not used in the paper: exports the five CNN seeds for an in-browser research demo |
 
 `run_queue.sh` runs steps 6–10 for the paper's later experiments in one unattended queue (about 4 hours on an H100):
 
@@ -118,7 +139,7 @@ cat scripts/logs/status.txt
 ```bibtex
 @misc{tatavarty2026consistency,
   author = {Tatavarty, V. S. Kishor},
-  title  = {Consistency Is Not Correctness: Benchmarking {CNNs} and Vision--Language Models for Gardner Blastocyst Grading},
+  title  = {Consistency Is Not Correctness: Benchmarking Grading Agreement and Explanation Grounding in {CNNs} and Vision--Language Models for Gardner Blastocyst Grading},
   year   = {2026},
   note   = {arXiv preprint}
 }

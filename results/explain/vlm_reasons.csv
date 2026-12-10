@@ -1,0 +1,870 @@
+image,answer,p_EXP,p_ICM,p_TE,reason,icm_true_place,icm_stated,icm_place_match,icm_gold,te_gold
+0004_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7577238082885742,0.6217811703681946,0.5175197124481201,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate amount of cellular differentiation, which supports the grade B classification.",middle centre,centre,1.0,1,1
+0005_08.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.753744900226593,0.5808029174804688,0.6180369853973389,"(1) The inner cell mass (ICM) is located in the upper left portion of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the lower right part of the image. Its uniform thickness and even distribution support the grade A classification as it indicates a healthy and symmetrical development.",upper left,left upper,1.0,0,0
+0008_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.4745121896266937,0.7811340689659119,0.44948649406433105,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification as it indicates a healthy and consistent development.",middle centre,centre,1.0,0,0
+0011_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.4976833462715149,0.9989942908287048,0.999773383140564,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not fully developed, which also supports the grade ND as it indicates that the outer layer of the blastocyst has not yet formed into a proper trophoblast layer.",middle centre,,,ND,ND
+0011_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9183037281036377,0.49935534596443176,0.4908469617366791,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle left,centre,0.0,1,0
+0014_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.1725936233997345,0.6466845870018005,0.5366688966751099,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A classification as it indicates a healthy and well-formed outer layer.",upper centre,centre,0.0,ND,ND
+0014_05.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7348021864891052,0.9994986057281494,0.9999049305915833,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+(2) The trophectoderm appears to be thin and lacks the typical layering and differentiation seen in a grade 1 blastocyst, supporting the grade ND.",upper centre,,,ND,ND
+0017_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.649941086769104,0.9991755485534668,0.999812126159668,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+
+(2) The trophectoderm appears to be thin and not well-defined, which also supports the grade ND as it does not show the typical thick, uniform layer expected at this stage of development.",middle centre,,,ND,ND
+0020_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.874785840511322,0.6669661998748779,0.5838156342506409,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A because it is uniformly thick and continuous without any defects or irregularities.",upper left,centre,0.0,NA,2
+0024_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7863793969154358,0.4746650755405426,0.4992612898349762,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate amount of cellular differentiation, which supports the grade B classification.",middle right,left upper,0.0,1,2
+0025_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.34911617636680603,0.6180539131164551,0.436842143535614,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+0029_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.4635089635848999,0.9996359348297119,0.9999316930770874,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not well-defined, which also supports the grade ND as it does not show the typical thick, uniform layer expected in a healthy blastocyst.",middle centre,,,ND,ND
+0036_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.48507994413375854,0.9996420741081238,0.9999499917030334,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical thick, uniform layer that would be expected in a higher-grade blastocyst.",middle centre,,,ND,ND
+0036_05.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.4674493670463562,0.9998680949211121,0.9997266530990601,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+
+(2) The trophectoderm appears to be thin and not well-defined, which also supports the grade ND, indicating that the outer layer of the blastocyst is not fully developed or organized.",upper right,,,NA,0
+0037_01.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.7033560276031494,0.4748830795288086,0.4048754572868347,"(1) The inner cell mass (ICM) is located in the upper left portion of the image. It appears well-defined and compact, supporting the grade B assessment.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous structure, indicating a grade B quality.",middle right,left upper,0.0,0,0
+0039_03.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.6185001730918884,0.9998465776443481,0.9998826384544373,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+0047_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8830523490905762,0.5136285424232483,0.4805973768234253,"(1) The ICM is located at the upper center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is smooth and even, indicating a high-grade A classification.",upper right,centre upper,0.0,0,0
+0048_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9357190132141113,0.5467352271080017,0.5172776579856873,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,1,0
+0052_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8983253836631775,0.748547375202179,0.5839177370071411,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,0,1
+0054_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5121222734451294,0.9121080040931702,0.5221712589263916,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,0,0
+0057_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8913929462432861,0.7444962859153748,0.6506043672561646,"(1) The ICM is located in the lower center of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen as a continuous and smooth layer around the periphery of the blastocyst, supporting the grade A classification.",lower centre,centre lower,1.0,0,0
+0057_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8618871569633484,0.8788214325904846,0.759236752986908,"(1) The ICM is located in the upper left portion of the image. Its presence as a distinct, well-defined cluster of cells supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A classification.",middle centre,left upper,0.0,0,0
+0061_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5473266839981079,0.7233615517616272,0.5219566226005554,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,0,1
+0062_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8829411864280701,0.6370208263397217,0.4806038737297058,"(1) The ICM is located in the lower left of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A classification.",lower centre,left lower,0.0,0,0
+0066_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8276284337043762,0.6954962611198425,0.5838253498077393,"(1) The ICM is located in the upper left portion of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper right area of the image. Its uniformity and completeness support the grade A classification as it appears intact and without any defects.",middle centre,left upper,0.0,0,0
+0066_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7967312335968018,0.8325862884521484,0.8438663482666016,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle right,centre,0.0,0,0
+0067_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5435624122619629,0.6382876038551331,0.4608268141746521,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,ND,ND
+0070_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7327178716659546,0.6815996766090393,0.49670010805130005,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some areas of slight irregularity, which supports the grade B classification.",middle centre,centre,1.0,0,2
+0071_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.44715771079063416,0.6785391569137573,0.47482767701148987,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some unevenness, which supports the grade B classification.",middle centre,centre,1.0,ND,ND
+0072_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7327330708503723,0.9996731281280518,0.9998976588249207,"(1) The ICM is not clearly visible in the image, which supports the grade ND as there is no discernible inner cell mass.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it indicates a lack of proper development.",middle centre,,,ND,ND
+0073_01.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.6313773393630981,0.9998067617416382,0.9997035264968872,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+0081_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7757059335708618,0.9012472033500671,0.7332354784011841,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the outer surface of the blastocyst without any defects or irregularities, which supports the grade A classification for this layer.",middle centre,centre,1.0,0,0
+0084_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.915732741355896,0.7476740479469299,0.6218098998069763,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle centre,centre,1.0,0,2
+0092_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5548652410507202,0.9155153632164001,0.5226560831069946,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",upper centre,centre,0.0,0,0
+0092_06.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7757130265235901,0.8109874129295349,0.6785708069801331,"(1) The ICM is located in the upper right portion of the image. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of irregularities or disruptions, which supports the grade A classification for the trophectoderm.",upper right,right upper,1.0,0,0
+0097_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7070574164390564,0.7632167339324951,0.5176067352294922,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which is the outer layer of the blastocyst, shows a relatively even distribution of cells without significant thickening or defects, supporting the grade B classification.",middle centre,left upper,0.0,0,1
+0101_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8334234952926636,0.9130216836929321,0.8227070569992065,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,0,0
+0102_03.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.5517963171005249,0.49927741289138794,0.3751349151134491,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade B assessment.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade B assessment.",middle centre,centre,1.0,1,1
+0105_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.4893151521682739,0.4679746627807617,0.4607680141925812,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some areas of slight irregularity, which supports the grade B classification.",middle right,centre,0.0,0,0
+0105_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8611835837364197,0.8300862908363342,0.6471574306488037,"(1) The ICM is located in the lower right of the image. Its presence as a distinct, well-defined cluster of cells supports the grade A rating.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A rating.",lower centre,lower right,0.0,0,1
+0105_06.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""C""}<|im_end|>",0.8005867600440979,0.511934757232666,0.3327958881855011,"(1) The ICM is located in the center of the blastocyst. Grade B is supported by the presence of a well-defined inner cell mass with a clear boundary and a relatively uniform distribution of cells.
+
+(2) The trophectoderm grade C is indicated by the presence of a thin layer of cells surrounding the blastocyst, which appears to be continuous but not overly thick or unevenly distributed.",middle left,centre,0.0,1,2
+0113_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8782517313957214,0.7713520526885986,0.6816562414169312,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,0
+0113_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8854074478149414,0.8619049787521362,0.5839634537696838,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and intact, which supports the grade A classification as it indicates a healthy outer layer of cells surrounding the blastocyst.",middle right,centre,0.0,1,NA
+0116_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6617445349693298,0.612054169178009,0.5430604815483093,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle right,centre,0.0,1,2
+0116_05.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.7210118770599365,0.43462473154067993,0.3749370276927948,"(1) The inner cell mass (ICM) is located in the lower right portion of the image. It appears as a dense cluster of cells, which supports the grade B assessment.
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a well-defined and uniform appearance, supporting the grade B assessment.",middle centre,lower right,0.0,0,1
+0117_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7348544597625732,0.6505691409111023,0.4806811809539795,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification as it appears healthy and without any visible defects or irregularities.",upper centre,centre,0.0,0,1
+0119_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8973528146743774,0.47483089566230774,0.44950205087661743,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",upper centre,centre,0.0,2,1
+0123_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7791281938552856,0.486019492149353,0.5251262187957764,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be slightly uneven, which supports the grade B classification.",middle centre,centre,1.0,0,2
+0126_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8156245946884155,0.864285409450531,0.7379204630851746,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification as it appears healthy and without any visible defects or irregularities.",middle centre,centre,1.0,0,0
+0126_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7839723825454712,0.422016441822052,0.475170761346817,"(1) The ICM is located in the upper left portion of the image. It appears as a distinct, well-defined cluster of cells, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a relatively even distribution with some areas appearing slightly less developed, which supports the grade B classification.",middle centre,left upper,0.0,ND,ND
+0126_10.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.742304265499115,0.5119457840919495,0.43703553080558777,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,1,1
+0130_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7302581667900085,0.9224354028701782,0.7832027077674866,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,0,0
+0135_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.816374659538269,0.6684314608573914,0.7051981687545776,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle left,centre,0.0,0,0
+0135_05.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.8315214514732361,0.49188849329948425,0.3882308006286621,"(1) The ICM is located in the upper center of the image. It appears well-defined and compact, which supports the grade B assessment.
+
+(2) The trophectoderm is characterized by a smooth and even layer surrounding the blastocyst, indicating good quality and supporting the grade B evaluation.",upper centre,centre upper,1.0,2,0
+0148_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.889700710773468,0.8317496180534363,0.6507163643836975,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification as it appears healthy and without any visible defects or irregularities.",middle right,centre,0.0,0,0
+0148_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7240169048309326,0.5791354179382324,0.4370993971824646,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+0149_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8163833618164062,0.6426063179969788,0.6218189597129822,"(1) The inner cell mass (ICM) is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,0,0
+0150_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.86617112159729,0.6400485634803772,0.44362783432006836,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some areas of slight irregularity, which supports the grade B classification.",lower centre,left upper,0.0,1,1
+0151_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7324237823486328,0.5918674468994141,0.5150579214096069,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some variation in thickness, which supports the grade B classification.",middle centre,centre,1.0,1,0
+0153_03.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5949001908302307,0.9995380640029907,0.9999008178710938,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+(2) The trophectoderm appears to be thin and lacks the typical layering and differentiation seen in a grade 1 blastocyst, supporting the grade ND.",middle centre,,,ND,ND
+0155_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8642538189888,0.6966927647590637,0.671278715133667,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,1,1
+0156_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6787458062171936,0.8475983142852783,0.779227614402771,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A classification.",middle left,left upper,0.0,1,0
+0162_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8604113459587097,0.7212882041931152,0.6336238980293274,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A classification.",middle centre,left upper,0.0,1,1
+0163_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7330033779144287,0.6057149171829224,0.49180081486701965,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be slightly uneven, which supports the grade B classification.",middle centre,centre,1.0,0,1
+0163_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.24813556671142578,0.6977614760398865,0.4343324601650238,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some variation in thickness, which supports the grade B classification.",middle centre,centre,1.0,0,2
+0166_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.866599977016449,0.8117514848709106,0.6815205812454224,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification as it indicates a healthy and consistent development.",middle centre,centre,1.0,0,1
+0167_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8682531118392944,0.5136256814002991,0.4436013698577881,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",upper centre,centre,0.0,NA,1
+0169_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8316653966903687,0.8317520022392273,0.7332279086112976,"(1) The ICM is located in the upper left portion of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen covering the majority of the blastocyst's surface. Its uniformity and completeness support the grade A classification.",middle left,left upper,0.0,0,0
+0173_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7527371048927307,0.7477186918258667,0.5738310813903809,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the outer surface of the blastocyst without any defects or irregularities, which supports the grade A classification for this layer.",middle centre,centre,1.0,0,NA
+0174_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7965437769889832,0.6967118978500366,0.618043839931488,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A assessment.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A quality.",upper right,left upper,0.0,0,0
+0175_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7525177001953125,0.4924042820930481,0.46802422404289246,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,1,1
+0176_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9146273136138916,0.5136603713035583,0.5614062547683716,"(1) The ICM is located in the upper left portion of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper right area of the image. Its uniformity and thickness support the grade A classification as it appears consistent and well-developed.",upper left,left upper,1.0,2,NA
+0182_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.848040759563446,0.748535692691803,0.5483443737030029,"(1) The ICM is located in the upper center of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A classification.",middle centre,centre upper,0.0,0,1
+0183_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5047992467880249,0.9997792840003967,0.9998794794082642,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical thick, uniform layer that would be expected at this stage of development.",middle centre,,,ND,ND
+0184_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8147192597389221,0.8307133316993713,0.609154999256134,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle right,centre,0.0,0,0
+0184_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8929528594017029,0.7001728415489197,0.5881528854370117,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,0,1
+0188_01.png,"{""expansion"": 4, ""icm"": ""B"", ""te"": ""A""}<|im_end|>",0.9065457582473755,0.5114049315452576,0.37521132826805115,"(1) The ICM is located in the upper left portion of the blastocyst. Grade B for the ICM is supported by its well-defined and compact appearance.
+
+(2) The trophectoderm is characterized by its uniform and smooth surface, which supports the grade A classification.",upper right,left upper,0.0,1,2
+0189_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8447479605674744,0.7720247507095337,0.5430762767791748,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance without any defects or irregularities, supporting the grade A classification.",middle left,left upper,0.0,1,1
+0194_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5802944302558899,0.5732431411743164,0.45276176929473877,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some variation in thickness, which supports the grade B classification.",middle centre,centre,1.0,0,1
+199_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8165172934532166,0.7485612034797668,0.73329097032547,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle right,centre,0.0,0,0
+200_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5293189883232117,0.9997878074645996,0.999923586845398,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+201_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.864230215549469,0.8485308885574341,0.779194712638855,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",upper centre,centre,0.0,0,0
+203_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8508740663528442,0.5775203108787537,0.44962504506111145,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A assessment.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A assessment.",upper centre,left upper,0.0,0,1
+204_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.29506915807724,0.5979747772216797,0.6978330612182617,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+205_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8778117299079895,0.7476072311401367,0.45490309596061707,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",lower centre,centre,0.0,0,1
+209_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5830264687538147,0.6925232410430908,0.4680131673812866,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be slightly uneven, which supports the grade B classification.",middle centre,centre,1.0,0,0
+211_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7958187460899353,0.7467861175537109,0.7081482410430908,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",lower centre,centre,0.0,0,0
+212_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.6838576197624207,0.9997065663337708,0.9999293088912964,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure that would indicate its presence or quality.
+
+(2) The trophectoderm appears to be thin and lacks distinct differentiation, supporting the grade ND as it does not show the typical characteristics of a well-developed trophoblast layer.",middle centre,,,ND,ND
+212_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7502630949020386,0.9995728731155396,0.9998758435249329,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure that would indicate its presence or quality.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophoblast layer.",middle centre,,,ND,ND
+213_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.6334908604621887,0.9998432993888855,0.9998510479927063,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+215_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6015097498893738,0.763115406036377,0.4680726230144501,"(1) The ICM is located in the upper center of the image. Its uniform appearance and well-defined boundary support the grade A assessment.
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A assessment.",middle centre,centre upper,0.0,0,NA
+215_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8339087963104248,0.7251055836677551,0.705220103263855,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification for this layer.",lower centre,centre,0.0,1,NA
+216_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9183562994003296,0.5156418085098267,0.4188506305217743,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle centre,centre,1.0,0,1
+221_06.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8761240243911743,0.4777032732963562,0.4436580538749695,"(1) The ICM is located at the bottom of the blastocyst, and its presence and size support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",lower left,lower,1.0,0,0
+221_07.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.800609290599823,0.5500327944755554,0.579038143157959,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",,centre,,0,0
+237_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8803833723068237,0.5792508721351624,0.460675448179245,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,0,2
+243_01.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.47970664501190186,0.9997726082801819,0.9999457597732544,"(1) The ICM is not clearly visible in the image, which supports the grade ND as there is no discernible inner cell mass.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show a robust or well-developed outer layer.",middle centre,,,0,1
+251_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5513969659805298,0.4434846341609955,0.42191609740257263,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A because it is uniformly thick and continuous without any defects or irregularities.",upper centre,centre,0.0,2,0
+255_01.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.479270875453949,0.9997078776359558,0.9997043609619141,"(1) The ICM is not clearly visible in the image, which supports the grade ND as there is no discernible inner cell mass present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophoblast layer.",middle centre,,,ND,ND
+255_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.4587073028087616,0.9993197917938232,0.9998382329940796,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure that would indicate its presence or quality.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophoblast layer.",middle centre,,,ND,ND
+257_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.42057695984840393,0.7790514230728149,0.505790114402771,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is also classified as grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,1,1
+258_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8328848481178284,0.8135573863983154,0.7792481184005737,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and intact around the blastocyst, which supports the grade A classification as it indicates a healthy outer layer that has not been compromised.",upper centre,centre,0.0,0,0
+262_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8143972158432007,0.7468030452728271,0.7107594609260559,"(1) The ICM is located in the lower right of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper left of the image. Its uniformity and completeness support the grade A classification as it appears intact and without any defects.",lower right,lower right,1.0,0,0
+275_07.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8642471432685852,0.7879414558410645,0.6091970205307007,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,0,1
+277_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.49004998803138733,0.9991716742515564,0.9998630285263062,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical thick, uniform layer that would be expected in a healthy blastocyst.",lower centre,,,ND,ND
+279_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5757826566696167,0.4434354603290558,0.4680251181125641,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some unevenness, which supports the grade B classification.",middle left,left upper,0.0,2,2
+281_01.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.48535189032554626,0.9997463822364807,0.9999445676803589,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+
+(2) The trophectoderm appears to be thin and lacks the typical layering and differentiation seen in a grade 2 blastocyst, supporting the grade ND assessment.",middle centre,,,ND,ND
+282_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7073469758033752,0.9991734027862549,0.999848484992981,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure that would indicate its presence or quality.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophoblast layer.",middle centre,,,ND,ND
+283_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.705214262008667,0.8210057616233826,0.5429432392120361,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification as it indicates a healthy and consistent development.",middle centre,centre,1.0,0,0
+283_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7797245979309082,0.6536903381347656,0.5681295394897461,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of expansion, supporting the grade B classification.",middle centre,centre,1.0,0,2
+288_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8802898526191711,0.511421263217926,0.5737887024879456,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,0
+292_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9127753376960754,0.5173934698104858,0.4680115878582001,"(1) The ICM is located in the upper right portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A classification.",upper right,right upper,1.0,NA,1
+294_03.png,"{""expansion"": 4, ""icm"": ""B"", ""te"": ""C""}<|im_end|>",0.9189732074737549,0.5615822672843933,0.3904796242713928,"(1) The inner cell mass (ICM) is located in the upper left portion of the image. Grade B for the ICM suggests that there is a well-defined and compact cluster of cells, which is evident in this image.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of expansion and differentiation, supporting a grade C classification.",middle centre,left upper,0.0,0,2
+300_07.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7724237442016602,0.7332453727722168,0.43712157011032104,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some variation in thickness, which supports the grade B classification.",middle centre,centre,1.0,0,1
+301_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8638624548912048,0.8785485625267029,0.643027126789093,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,0,0
+301_07.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9165781736373901,0.5791820883750916,0.5221791863441467,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle left,left upper,0.0,0,0
+302_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6575949788093567,0.7569973468780518,0.4916907250881195,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm shows a slightly uneven distribution of cells, which supports the grade B classification.",middle centre,centre,1.0,0,0
+304_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.2885109484195709,0.7401415705680847,0.4607577919960022,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be slightly uneven, which supports the grade B classification.",middle centre,centre,1.0,ND,ND
+306_02.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.49740147590637207,0.9993653893470764,0.9998428225517273,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not fully developed, which also supports the grade ND as it indicates that the outer layer of the blastocyst has not yet formed into a proper trophoblast layer.",middle centre,,,ND,ND
+307_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7792901992797852,0.8109524846076965,0.5303879976272583,"(1) The inner cell mass (ICM) is located in the upper left portion of the image. Its presence and organization support the grade A classification as it appears well-defined and compact.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the lower right area of the image. Its uniformity and even distribution across the surface support the grade A classification.",middle centre,left upper,0.0,0,NA
+309_04.png,"{""expansion"": 4, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.859739363193512,0.6148738265037537,0.3612188696861267,"(1) The inner cell mass (ICM) is located in the center of the blastocyst. It appears to be well-defined and compact, which supports the grade B assessment.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a smooth and even distribution, indicating good quality and supporting the grade B evaluation.",lower centre,centre,0.0,0,0
+310_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9036222100257874,0.7212991118431091,0.49090448021888733,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A classification as it indicates a healthy and well-formed outer layer.",middle centre,centre,1.0,0,1
+310_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8693800568580627,0.5806805491447449,0.490904301404953,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,1,1
+311_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8469604253768921,0.5060361623764038,0.5575396418571472,"(1) The inner cell mass (ICM) is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A because it is uniformly thick and continuous without any defects or irregularities.",lower right,centre,0.0,2,2
+311_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8682175874710083,0.6076213717460632,0.5172683596611023,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and intact, which supports the grade A classification as it indicates a healthy outer layer of cells surrounding the blastocyst.",lower centre,centre,0.0,0,1
+319_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5929964780807495,0.7249235510826111,0.7051810026168823,"(1) The ICM is located in the center of the blastocyst. Its presence as a distinct, well-defined cluster of cells supports the grade A assessment.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A assessment.",middle right,centre,0.0,1,0
+319_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.8981807231903076,0.5680561661720276,0.4528263807296753,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which is the outer layer of the blastocyst, shows a relatively even distribution of cells without significant clumping or defects, supporting the grade B classification.",upper centre,left upper,0.0,1,2
+319_06.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.674187958240509,0.7890725135803223,0.5532976388931274,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,0
+322_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7325100898742676,0.9996950030326843,0.9999008178710938,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+
+(2) The trophectoderm appears to be thin and not well-defined, which also supports the grade ND as it does not show the typical thickened and organized layer that would be expected at this stage of development.",middle centre,,,ND,ND
+324_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8269472718238831,0.5424232482910156,0.44356968998908997,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",lower centre,centre,0.0,1,1
+326_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6900428533554077,0.477593332529068,0.4918518364429474,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,0,0
+328_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8144007325172424,0.7932884693145752,0.733310878276825,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",upper centre,centre,0.0,0,1
+329_03.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.5795921683311462,0.4606892168521881,0.39022016525268555,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade B assessment.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade B evaluation.",middle centre,centre,1.0,1,0
+333_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7366514801979065,0.670671820640564,0.5791394710540771,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+338_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.752377450466156,0.44359588623046875,0.4435900151729584,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle right,centre,0.0,0,1
+339_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8854407072067261,0.5500197410583496,0.4680202901363373,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,1,1
+341_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5193588733673096,0.4909704327583313,0.49196135997772217,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,ND,ND
+341_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8499081134796143,0.5953482985496521,0.4370623826980591,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+344_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9122200608253479,0.7001553773880005,0.6470577716827393,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,0,0
+345_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7691953778266907,0.6539104580879211,0.4371306598186493,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,ND,ND
+345_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8427470326423645,0.6745247840881348,0.5172423720359802,"(1) The ICM is located in the upper center of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A classification.",middle centre,centre upper,0.0,ND,ND
+347_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8336451053619385,0.8135107755661011,0.7332587838172913,"(1) The ICM is located in the lower right of the image. The presence of a well-defined and compact cluster of cells with a clear boundary supports the grade A classification.
+
+(2) The trophectoderm appears as a smooth, continuous layer surrounding the blastocyst, which supports the grade A classification.",lower left,lower right,0.0,0,0
+347_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.702942967414856,0.6334205269813538,0.47463884949684143,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows some unevenness and thinning, which supports the grade B classification.",middle centre,centre,1.0,0,1
+350_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7875484824180603,0.7712814211845398,0.5614999532699585,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,0,1
+352_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8884756565093994,0.7477192878723145,0.6843132376670837,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle left,centre,0.0,1,1
+352_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.48665592074394226,0.5575929880142212,0.4549354016780853,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment as it appears well-defined and compact.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous structure, supporting the grade A assessment.",middle centre,centre,1.0,0,0
+353_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8654083013534546,0.9025338888168335,0.6815290451049805,"(1) The ICM is located in the center of the blastocyst, and its uniform appearance and well-defined borders support the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,2,1
+357_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.830026388168335,0.7726061940193176,0.6507167220115662,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle left,centre,0.0,1,0
+361_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7965502738952637,0.8135713338851929,0.7850279808044434,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",upper right,centre,0.0,0,0
+365_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.8043856620788574,0.7078306078910828,0.4680187404155731,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm shows a slightly uneven distribution of cells, which supports the grade B classification.",middle centre,centre,1.0,0,1
+367_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.3802468180656433,0.6791486144065857,0.6328161358833313,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",upper centre,centre,0.0,0,0
+368_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7967341542243958,0.8642842769622803,0.7613505721092224,"(1) The ICM is located in the upper left portion of the image. Its presence and organization support the grade A assessment as it appears well-defined and compact.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper right area of the image. Its uniformity and lack of defects support the grade A assessment, indicating a healthy and consistent layer.",upper centre,left upper,0.0,1,0
+369_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8618890047073364,0.8906907439231873,0.6040328741073608,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A classification as it indicates a healthy and well-formed outer layer.",middle centre,centre,1.0,0,1
+369_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8965601325035095,0.7719785571098328,0.5881454944610596,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A classification as it indicates a healthy and well-formed outer layer.",lower centre,centre,0.0,0,0
+392_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8826605677604675,0.912748396396637,0.7016807198524475,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification as it indicates a healthy and consistent development.",middle centre,centre,1.0,0,0
+392_07.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6635413765907288,0.808740496635437,0.4920054078102112,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be thin and not fully developed, which supports the grade B classification.",lower centre,centre,0.0,0,0
+399_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8502827882766724,0.6976656913757324,0.6712558269500732,"(1) The ICM is located in the lower right portion of the image. The presence of a well-defined and compact cluster of cells supporting the grade A indicates a high-quality inner cell mass.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularities, which supports the grade A classification.",lower left,lower right,0.0,1,0
+399_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5214670896530151,0.5445923209190369,0.4607546627521515,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some areas of slight irregularity, which supports the grade B classification.",middle centre,centre,1.0,0,1
+400_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8166269659996033,0.7713599801063538,0.7849932909011841,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, with no signs of thinning or irregularities, which supports the grade A classification for the trophectoderm.",lower left,centre,0.0,0,0
+401_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8498201370239258,0.8779186606407166,0.7050676345825195,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,0
+401_02.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.747216522693634,0.46812790632247925,0.38859009742736816,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade B assessment.
+
+(2) The trophectoderm appears to be uniformly thick and continuous, which supports the grade B assessment for this layer.",middle centre,centre,1.0,0,0
+402_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8328814506530762,0.6967043876647949,0.6751293540000916,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",upper right,centre,0.0,0,0
+404_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.4806562066078186,0.6709888577461243,0.46059948205947876,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+406_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5871630907058716,0.9997838139533997,0.9999629259109497,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it indicates a lack of proper development or differentiation.",middle centre,,,ND,ND
+412_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7206876277923584,0.6401084661483765,0.5614051222801208,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen as a continuous and smooth layer surrounding the blastocoel, supporting the grade A classification due to its uniformity and lack of defects.",middle left,left upper,0.0,0,0
+414_07.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7967355251312256,0.7926539182662964,0.7052069306373596,"(1) The ICM is located in the lower right of the image. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of irregularities or disruptions, which supports the grade A classification for the trophectoderm.",lower right,lower right,1.0,0,0
+421_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6344442367553711,0.48602768778800964,0.46802088618278503,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of expansion, which supports the grade B classification.",middle centre,centre,1.0,0,0
+428_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8709594011306763,0.7938311696052551,0.708077073097229,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification for this stage.",middle centre,centre,1.0,0,NA
+430_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.8008776307106018,0.568076491355896,0.5279414653778076,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,1,1
+430_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.4183768332004547,0.69746333360672,0.5981496572494507,"(1) The ICM is located in the lower right of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",upper centre,lower right,0.0,ND,ND
+432_04.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.621062159538269,0.9995540380477905,0.9998236298561096,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure that would indicate its presence or quality.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical robustness expected for this stage of development.",middle centre,,,ND,ND
+433_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9145298600196838,0.5484722852706909,0.505926787853241,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle left,centre,0.0,0,1
+434_02.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.8688477277755737,0.9994232654571533,0.9998659491539001,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical thick, uniform layer that would be expected in a more developed blastocyst.",middle centre,,,ND,ND
+436_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8494832515716553,0.7492241263389587,0.5837407112121582,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+436_06.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7300683856010437,0.9385536313056946,0.8053700923919678,"(1) The ICM is located in the upper center of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, surrounding the blastocyst, shows a uniform layer of cells without any signs of fragmentation or irregularity, supporting the grade A classification.",upper centre,centre upper,1.0,1,0
+438_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.927819550037384,0.7918739318847656,0.7107099294662476,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle right,centre,0.0,0,0
+439_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.2257070541381836,0.811970591545105,0.6712691783905029,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,ND,ND
+444_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5691511034965515,0.7079658508300781,0.5475348830223083,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",lower centre,centre,0.0,ND,ND
+446_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7510683536529541,0.4860365092754364,0.49670228362083435,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,0,2
+451_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6325150728225708,0.6843559741973877,0.43704408407211304,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+452_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8618716597557068,0.8325351476669312,0.7379068732261658,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification as it appears smooth and without any visible defects or irregularities.",middle centre,centre,1.0,0,0
+456_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8139674663543701,0.7705675363540649,0.7379335165023804,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle right,centre,0.0,1,0
+457_04.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.715948760509491,0.7080678939819336,0.4919268488883972,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of differentiation, supporting the grade B classification.",middle centre,centre,1.0,1,0
+460_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7635131478309631,0.5755147337913513,0.4370253086090088,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle left,centre,0.0,0,1
+462_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.64620441198349,0.9997349977493286,0.9999182224273682,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+462_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.4912632703781128,0.6868025660514832,0.4806581437587738,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,1,1
+467_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7361506223678589,0.6925464272499084,0.4751293361186981,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some areas of slight irregularity, which supports the grade B classification.",middle centre,centre,1.0,0,1
+471_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7183371186256409,0.5753888487815857,0.517532229423523,"(1) The ICM is located in the lower right of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a relatively even distribution of cells without significant thickening or fragmentation, supporting the grade B classification.",lower centre,lower right,0.0,2,2
+474_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.4884273409843445,0.8754737973213196,0.643075168132782,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",upper centre,centre,0.0,0,0
+483_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7132703065872192,0.6280419826507568,0.5151007771492004,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows some irregularities and thinning, which supports the grade B classification.",middle centre,centre,1.0,0,0
+484_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8167259693145752,0.6977513432502747,0.6471313238143921,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A classification.",middle left,left upper,0.0,0,0
+495_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8116756677627563,0.7185797691345215,0.6040764451026917,"(1) The ICM is located in the center of the blastocyst. Its presence as a distinct, well-defined cluster of cells supports the grade A rating.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A rating.",upper centre,centre,0.0,0,2
+496_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7761707305908203,0.9125107526779175,0.8209829330444336,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",upper right,centre,0.0,2,0
+496_06.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7608311772346497,0.48595210909843445,0.526479959487915,"(1) The ICM is located at the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,1,0
+504_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8996078968048096,0.8770812153816223,0.5303953886032104,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,1,1
+505_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7214409708976746,0.5541069507598877,0.4805634021759033,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle left,centre,0.0,1,1
+508_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.17353864014148712,0.8225971460342407,0.661736011505127,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment as they indicate a well-developed and organized inner cell mass.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A assessment as it indicates a healthy and well-formed outer layer.",middle left,centre,0.0,ND,ND
+508_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6661487817764282,0.8312059044837952,0.6430240273475647,"(1) The ICM is located at the center of the blastocyst, and its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle right,centre,0.0,1,0
+511_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8489010334014893,0.8907117247581482,0.8242335319519043,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification for this layer.",middle centre,centre,1.0,NA,0
+512_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8150686621665955,0.7731979489326477,0.7570034861564636,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A assessment.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A assessment.",middle centre,left upper,0.0,2,2
+516_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.46118247509002686,0.7766907215118408,0.5151786804199219,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of expansion and differentiation, supporting the grade B classification.",middle centre,centre,1.0,0,0
+519_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6382365822792053,0.5733014941215515,0.4528493583202362,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of expansion and evenness, supporting the grade B classification.",middle left,left upper,0.0,1,1
+523_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5475696921348572,0.6749370694160461,0.40645670890808105,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+524_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6606231927871704,0.5265030860900879,0.49664628505706787,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears to be slightly uneven, which supports the grade B classification.",upper centre,centre,0.0,1,1
+525_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7892816066741943,0.7431796789169312,0.6181507706642151,"(1) The ICM is located in the upper left portion of the image. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",lower centre,left upper,0.0,0,1
+528_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6065160632133484,0.845520555973053,0.48061588406562805,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,0,1
+529_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.816043496131897,0.7251083254814148,0.6751394867897034,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle left,centre,0.0,2,2
+531_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8198610544204712,0.6401125192642212,0.6470866203308105,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is smooth and even, indicating a high-grade A classification.",middle left,left upper,0.0,0,NA
+537_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8575021028518677,0.7938499450683594,0.6750943660736084,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle left,centre,0.0,0,0
+539_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8878449201583862,0.6966395378112793,0.6506489515304565,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle right,centre,0.0,0,2
+541_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.2087743729352951,0.6816299557685852,0.6139418482780457,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,2,2
+545_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7958187460899353,0.6955035924911499,0.6507623791694641,"(1) The ICM is located in the upper left portion of the image. Its presence as a distinct cluster of cells with a well-defined boundary supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle left,left upper,0.0,2,0
+547_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8843650221824646,0.9388282299041748,0.7333301901817322,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A classification.",middle centre,left upper,0.0,0,2
+549_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8342335820198059,0.7720431089401245,0.7081413269042969,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,1
+556_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7763266563415527,0.7477367520332336,0.7052322030067444,"(1) The ICM is located in the upper right portion of the image. The presence of a well-defined and compact inner cell mass with no signs of fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of irregularities or disruptions, which supports the grade A classification.",upper centre,right upper,0.0,0,1
+558_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6233627796173096,0.5880821347236633,0.5738062858581543,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment as they indicate a well-formed and organized inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A assessment as it indicates a healthy and even distribution of the outer layer.",middle centre,centre,1.0,1,0
+560_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6845843195915222,0.7107747793197632,0.5430651903152466,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment as it appears well-defined and compact.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous structure, supporting the grade A assessment.",middle centre,centre,1.0,0,0
+560_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9027929306030273,0.7234439253807068,0.735779881477356,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle centre,centre,1.0,0,NA
+563_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8754759430885315,0.6696450114250183,0.6507391333580017,"(1) The ICM is located in the center of the blastocyst, and its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is thick and uniform, indicating a high-grade A classification.",lower centre,centre,0.0,1,0
+564_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.49170756340026855,0.480601966381073,0.490896999835968,"(1) The ICM is located in the center of the blastocyst, and its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A classification.",middle right,centre,0.0,1,1
+573_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.9336491823196411,0.9979621767997742,0.9998925924301147,"(1) The ICM is not clearly visible in the image, which supports the grade ND as there is no discernible inner cell mass.
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",middle centre,,,ND,ND
+574_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6299386024475098,0.6867532134056091,0.4606717824935913,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle left,centre,0.0,ND,ND
+579_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8604516983032227,0.8489398956298828,0.7107268571853638,"(1) The ICM is located in the upper left portion of the image. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper right area of the image. Its uniformity and completeness support the grade A classification as it appears intact and without any defects.",middle centre,left upper,0.0,1,0
+587_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.18535514175891876,0.8547385931015015,0.5299767255783081,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,0,1
+588_04.png,"{""expansion"": 4, ""icm"": ""B"", ""te"": ""A""}<|im_end|>",0.9085783958435059,0.5223129987716675,0.40127044916152954,"(1) The ICM is located in the center of the blastocyst. Grade B for the ICM is supported by its well-defined and compact appearance.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, exhibits a smooth and even distribution, supporting a grade A classification.",middle left,centre,0.0,0,1
+588_10.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9031643271446228,0.5733199715614319,0.5172070860862732,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the upper right area and is characterized by its uniform thickness and even distribution, supporting the grade A classification.",middle right,left upper,0.0,1,0
+591_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6892113089561462,0.5467043519020081,0.522162914276123,"(1) The ICM is located in the upper left portion of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,left upper,0.0,0,1
+600_04.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.4853319227695465,0.9998204112052917,0.9999212026596069,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanding blastocyst.
+
+(2) The trophectoderm appears to be thin and lacks the typical layering and differentiation seen in a grade 2 blastocyst, supporting the grade ND assessment.",middle centre,,,ND,ND
+602_03.png,"{""expansion"": 3, ""icm"": ""B"", ""te"": ""B""}<|im_end|>",0.5758107304573059,0.4680498242378235,0.33278578519821167,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade B classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade B classification for this layer.",upper centre,centre,0.0,0,2
+603_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8337010741233826,0.7731860876083374,0.759308397769928,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",lower right,centre,0.0,0,0
+607_06.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7302531599998474,0.9216933250427246,0.7792395949363708,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,0
+608_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6976069808006287,0.7918051481246948,0.4218030571937561,"(1) The ICM is located at the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+608_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8469809889793396,0.8117190003395081,0.7305188179016113,"(1) The ICM is located in the center of the blastocyst. Its presence as a distinct, well-defined cluster of cells supports the grade A rating.
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A rating.",middle centre,centre,1.0,0,0
+608_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5496379137039185,0.747557520866394,0.4494152069091797,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,0,2
+611_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7793716192245483,0.5524935722351074,0.48060643672943115,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle left,centre,0.0,0,0
+615_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5472773313522339,0.5953909158706665,0.4746858477592468,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a well-defined outer layer with some variation in thickness, which supports the grade B classification.",middle centre,centre,1.0,0,0
+616_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.17693603038787842,0.7178311944007874,0.6036942005157471,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+618_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5971419811248779,0.6784881353378296,0.5172786712646484,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+626_09.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5568495988845825,0.9998227953910828,0.9999382495880127,"(1) The inner cell mass (ICM) is not visible in the image, which supports the grade ND as there is no discernible ICM present.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it does not show the typical characteristics of a healthy trophectoderm layer.",upper centre,,,ND,ND
+628_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8863349556922913,0.7713094353675842,0.618049681186676,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",upper centre,centre,0.0,0,0
+629_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8437804579734802,0.7932654619216919,0.6180444955825806,"(1) The ICM is located in the upper left portion of the image. Its presence and organization support the grade A assessment as it appears well-defined and compact.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is seen in the lower right part of the image. Its uniformity and even distribution across the surface support the grade A assessment.",middle left,left upper,0.0,1,2
+632_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8790557384490967,0.7457141280174255,0.6218920350074768,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle centre,centre,1.0,0,0
+634_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8471495509147644,0.7925180196762085,0.5919110178947449,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",lower centre,centre,0.0,2,0
+634_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5475075840950012,0.4861709475517273,0.474692702293396,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,1,0
+636_07.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9043415188789368,0.8134965300559998,0.6816297769546509,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle left,centre,0.0,0,0
+636_08.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9033200740814209,0.7234260439872742,0.5954910516738892,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",lower centre,centre,0.0,0,1
+639_06.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8790524005889893,0.7674868702888489,0.5118584036827087,"(1) The ICM is located in the center of the blastocyst. Its presence and organization support the grade A assessment.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,0,0
+640_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9031631350517273,0.6976408362388611,0.48041823506355286,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle centre,centre,1.0,0,0
+641_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8996283411979675,0.8639048337936401,0.7379182577133179,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,0,0
+643_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8504705429077148,0.7477440237998962,0.7357383370399475,"(1) The ICM is located in the upper left portion of the image. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of irregularities or disruptions, which supports the grade A classification for the trophectoderm.",middle left,left upper,0.0,0,0
+648_09.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8746343851089478,0.877135157585144,0.7018992304801941,"(1) The ICM is located in the center of the blastocyst. Its presence as a distinct, well-defined cluster of cells supports the grade A rating.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A rating.",middle centre,centre,1.0,0,0
+649_05.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6716201901435852,0.5615430474281311,0.48065558075904846,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+652_04.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8739844560623169,0.7485195994377136,0.7080614566802979,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle right,centre,0.0,0,0
+658_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8596031665802002,0.813534140586853,0.7081679701805115,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle right,centre,0.0,0,0
+659_01.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.6169416904449463,0.9997223615646362,0.999941885471344,"(1) The inner cell mass (ICM) is not clearly visible in the image, which supports the grade ND as there is no discernible structure or organization of cells typical for an expanded blastocyst.
+(2) The trophectoderm appears to be thin and not well-defined, which also supports the grade ND as it does not show the typical thick, uniform layer expected in a healthy blastocyst.",middle centre,,,ND,ND
+660_03.png,"{""expansion"": 1, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.7327427864074707,0.9997135996818542,0.99980229139328,"(1) The inner cell mass (ICM) appears to be located towards the upper left of the image. The grade ND suggests that there is no discernible ICM, which could indicate a lack of visible cells or a very small cluster that is not clearly defined.
+
+(2) The trophectoderm, which is the outer layer of the blastocyst, shows no clear differentiation or organization, supporting the grade ND as it indicates a lack of distinct trophoblast layers or structures.",middle centre,left upper,0.0,ND,ND
+661_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.3311048448085785,0.5612709522247314,0.4805496037006378,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,0,1
+662_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6005524396896362,0.6250568628311157,0.5250957012176514,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass supports the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",upper centre,centre,0.0,ND,ND
+664_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8139557242393494,0.8294020295143127,0.6430556774139404,"(1) The ICM is located in the upper right portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A assessment.
+
+(2) The trophectoderm, covering the outer layer of the blastocyst, shows a uniform and continuous layer without any defects or irregularities, supporting the grade A assessment.",upper right,right upper,1.0,0,0
+667_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8995972871780396,0.7926179766654968,0.588089108467102,"(1) The ICM is located in the lower center of the image. Its presence as a distinct, well-defined cluster of cells supports the grade A assessment.
+
+(2) The trophectoderm appears as a continuous, smooth layer surrounding the blastocyst, which supports the grade A assessment.",lower centre,centre lower,1.0,0,2
+671_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8829491138458252,0.6954829692840576,0.5431141257286072,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle centre,centre,1.0,1,0
+677_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.6513984203338623,0.5316736102104187,0.5834898352622986,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",upper centre,centre,0.0,NA,0
+678_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8831474781036377,0.7696683406829834,0.6092011332511902,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle right,centre,0.0,0,NA
+687_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7947500348091125,0.9023067951202393,0.7850298285484314,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,0,0
+689_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6348795890808105,0.5340942740440369,0.4747128486633301,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports grade A.
+
+(2) The trophectoderm shows a moderate degree of expansion, with some areas appearing slightly less developed compared to others, which supports grade B.",middle centre,centre,1.0,1,0
+689_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9277634620666504,0.5775084495544434,0.47467830777168274,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle centre,centre,1.0,0,1
+693_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9014741778373718,0.5156013369560242,0.41893619298934937,"(1) The ICM is located in the upper left portion of the image. It appears as a distinct, well-defined cluster of cells with a clear boundary, supporting the grade A assessment.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, indicating a high-grade A assessment.",middle left,left upper,0.0,0,1
+702_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.24056898057460785,0.5966671705245972,0.5298435688018799,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous structure, supporting the grade A classification.",middle centre,centre,1.0,ND,ND
+704_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.8440025448799133,0.6683390140533447,0.4436132609844208,"(1) The ICM is located in the upper center of the image. Its presence and size support the grade A classification as it appears well-defined and occupies a significant portion of the blastocyst.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a moderate degree of differentiation and expansion, supporting the grade B classification.",upper centre,centre upper,1.0,0,2
+708_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.446297824382782,0.6815621852874756,0.48061057925224304,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A due to its uniform thickness and even distribution around the blastocyst.",middle centre,centre,1.0,2,1
+710_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8509700894355774,0.697683572769165,0.5984101295471191,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification.",middle right,centre,0.0,0,0
+720_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8899487853050232,0.7212748527526855,0.6093130707740784,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,1,2
+736_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.706463098526001,0.6816319823265076,0.4370892345905304,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",middle centre,centre,1.0,0,1
+746_01.png,"{""expansion"": 2, ""icm"": ""ND"", ""te"": ""ND""}<|im_end|>",0.5603624582290649,0.9993394613265991,0.9996426701545715,"(1) The inner cell mass (ICM) is located in the lower right portion of the image. The grade ND suggests that there is no discernible ICM, which could be due to its size or lack of visible structure.
+
+(2) The trophectoderm appears to be thin and not well-defined, supporting the grade ND as it indicates a lack of significant trophectoderm development.",middle centre,lower right,0.0,ND,ND
+755_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.5720582604408264,0.719903826713562,0.5063828229904175,"(1) The ICM is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a relatively even distribution of cells without significant defects or irregularities, supporting the grade B classification.",middle centre,left upper,0.0,0,0
+757_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8253057599067688,0.8638509511947632,0.5738141536712646,"(1) The ICM is located in the center of the blastocyst. Its presence as a distinct cluster of cells with a well-defined boundary supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,0,1
+759_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7799128293991089,0.5340860486030579,0.4953308701515198,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous around the blastocyst, which supports the grade A classification for this layer.",middle centre,centre,1.0,1,0
+759_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.6759012937545776,0.5484142899513245,0.4919663071632385,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,1,1
+761_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9175587296485901,0.8630353808403015,0.650680661201477,"(1) The ICM is located in the upper center of the image. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears as a smooth and continuous layer surrounding the blastocyst, indicating a high-grade A classification.",middle centre,centre upper,0.0,0,0
+762_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7065703272819519,0.7812962532043457,0.41893064975738525,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,1
+770_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.753746509552002,0.8485444784164429,0.8020268082618713,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification for this layer.",middle centre,centre,1.0,0,0
+781_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7963229417800903,0.8140063881874084,0.8020175695419312,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears to be uniformly thick and continuous without any signs of thinning or irregularities, which supports the grade A classification for this layer.",middle centre,centre,1.0,1,NA
+784_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8918206691741943,0.692611038684845,0.6181077361106873,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous structure, supporting the grade A classification.",middle centre,centre,1.0,1,1
+784_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.5759444236755371,0.6843077540397644,0.46797311305999756,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, is grade A because it is uniformly thick and continuous without any defects or irregularities.",middle left,centre,0.0,1,1
+790_03.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7540119886398315,0.9028265476226807,0.6844154000282288,"(1) The ICM is located in the upper left portion of the image. The presence of a well-defined and compact inner cell mass with a high degree of uniformity and no visible fragmentation supports the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with a smooth and even appearance, which supports the grade A classification.",upper left,left upper,1.0,1,0
+791_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.886746883392334,0.7889718413352966,0.633051335811615,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact structure, supporting the grade A classification.",lower centre,centre,0.0,0,0
+807_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7267388105392456,0.6429039239883423,0.5368648171424866,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle right,centre,0.0,ND,ND
+811_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7972917556762695,0.7467950582504272,0.8053895235061646,"(1) The ICM is located in the center of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears uniform and without any signs of irregularity or damage, which supports the grade A classification for this layer.",middle centre,centre,1.0,0,0
+813_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8853630423545837,0.7938098907470703,0.5484846234321594,"(1) The ICM is located in the upper left portion of the blastocyst. The presence of a well-defined and compact inner cell mass with no visible fragmentation or disorganization supports the grade A classification.
+
+(2) The trophectoderm appears uniform and without any signs of irregularity or damage, which supports the grade A classification for this layer.",upper centre,left upper,0.0,2,1
+819_01.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.2804952561855316,0.7272741794586182,0.4436109662055969,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",lower centre,centre,0.0,1,0
+824_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8604293465614319,0.6994760632514954,0.650756299495697,"(1) The ICM is located in the upper right portion of the image. The presence of a well-defined and compact cluster of cells supporting the grade A indicates a high-quality inner cell mass.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, appears uniform and continuous with no signs of fragmentation or irregularities, supporting the grade A classification.",upper right,right upper,1.0,NA,0
+824_03.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""B""}<|im_end|>",0.7865474224090576,0.6842070817947388,0.4838778078556061,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification.
+
+(2) The trophectoderm shows a moderate degree of differentiation, which supports the grade B classification.",middle centre,centre,1.0,0,1
+830_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8545957803726196,0.8321886658668518,0.7613621354103088,"(1) The ICM is located at the center of the blastocyst, and its presence and organization support the grade A classification.
+
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification for this stage.",upper centre,centre,0.0,0,0
+832_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.9085612893104553,0.6966174244880676,0.6250693798065186,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and continuous appearance, supporting the grade A classification.",upper right,centre,0.0,1,0
+832_02.png,"{""expansion"": 3, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.7116710543632507,0.7007035613059998,0.6385255455970764,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as it appears well-defined and abundant.
+
+(2) The trophectoderm, which forms the outer layer of the blastocyst, shows a uniform and intact appearance, supporting the grade A classification.",middle centre,centre,1.0,1,0
+833_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8854215145111084,0.7736573219299316,0.7357333898544312,"(1) The ICM is located in the center of the blastocyst. Its presence and size support the grade A classification as they indicate a healthy and well-developed inner cell mass.
+
+(2) The trophectoderm appears uniform and covers the entire surface of the blastocyst, which supports the grade A classification as it indicates a healthy and well-formed outer layer.",middle centre,centre,1.0,NA,1
+835_05.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8266079425811768,0.8117421865463257,0.6786162257194519,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A classification.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A classification.",middle right,centre,0.0,0,NA
+836_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8150725364685059,0.609399676322937,0.6181429028511047,"(1) The inner cell mass (ICM) is located in the upper left portion of the image. It appears as a dense cluster of cells with a well-defined boundary, which supports the grade A classification.
+
+(2) The trophectoderm, which is the outer layer of the blastocyst, is seen in the lower right area of the image. It shows a uniform and continuous layer without any defects or irregularities, supporting the grade A classification.",middle right,left upper,0.0,2,1
+837_01.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.8853221535682678,0.8903073072433472,0.6218072175979614,"(1) The ICM is located in the center of the blastocyst. Its uniform appearance and well-defined boundary support the grade A classification.
+
+(2) The trophectoderm appears as a continuous layer surrounding the blastocyst, with no signs of fragmentation or irregularity, which supports the grade A classification.",middle centre,centre,1.0,0,1
+837_02.png,"{""expansion"": 4, ""icm"": ""A"", ""te"": ""A""}<|im_end|>",0.658025860786438,0.7719360589981079,0.6751049160957336,"(1) The ICM is located in the center of the blastocyst, and its presence and organization support the grade A assessment.
+(2) The trophectoderm appears uniform and well-defined, which supports the grade A assessment.",middle left,centre,0.0,1,2

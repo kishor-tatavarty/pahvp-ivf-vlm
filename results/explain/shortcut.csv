@@ -1,0 +1,7 @@
+model,head,V_model_grade_vs_its_exp,V_gold_grade_vs_gold_exp,V_model_grade_vs_gold_grade
+cnnlstm,ICM,0.822,0.204,0.142
+cnnlstm,TE,0.713,0.161,0.143
+convnext,ICM,0.534,0.204,0.33
+convnext,TE,0.516,0.161,0.474
+vlm,ICM,0.723,0.204,0.037
+vlm,TE,0.642,0.161,0.18

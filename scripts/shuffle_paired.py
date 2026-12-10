@@ -5,7 +5,7 @@ For every gradable gold image i and every map (model, method, head; maps average
   null_i        = mean share of map i on the regions of 200 other gradable images from OTHER patients
   excess_i      = energy_i - null_i           (paired within the image)
 The mean excess gets a 95% bootstrap CI over patients (2,000 resamples, each patient with all its images)
-and a one-sided bootstrap p-value (share of resamples with mean excess <= 0).
+and a one-sided bootstrap p-value (share of resamples with mean excess <= 0), Holm-adjusted across all maps.
 
 Usage:  python scripts/shuffle_paired.py
 Output: $PAHVP_IVF_ROOT/explain/shuffle_paired.csv
@@ -55,5 +55,11 @@ for (kind, meth, h), lst in sorted(maps.items()):
     rows.append(dict(model=kind, method=meth, head=h, n_images=len(ex), n_patients=len(up), n_seeds=len(lst),
                      energy=own.mean(), shuffle_null=null.mean(), excess=ex.mean(),
                      lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5), p_one_sided=(bs <= 0).mean()))
-out = pd.DataFrame(rows); out.to_csv(EX / "shuffle_paired.csv", index=False)
+out = pd.DataFrame(rows)
+# Holm adjustment across all maps; a bootstrap p of 0 is treated as 1/NB (no resample at or below zero)
+pv = np.maximum(out.p_one_sided.values, 1 / NB); order = np.argsort(pv); m = len(pv); adj = np.empty(m); run = 0.0
+for r, i in enumerate(order):
+    run = max(run, min(1.0, (m - r) * pv[i])); adj[i] = run
+out["p_holm"] = adj
+out.to_csv(EX / "shuffle_paired.csv", index=False)
 pd.set_option("display.width", 200); print(out.round(3).to_string(index=False))

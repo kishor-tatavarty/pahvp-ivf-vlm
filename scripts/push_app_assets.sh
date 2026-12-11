@@ -5,7 +5,7 @@ G="XXXXX"
 set -e
 SRC="${PAHVP_IVF_ROOT:-/workspace/pahvp-ivf}/app"
 rm -rf /tmp/app-assets && mkdir /tmp/app-assets
-cp "$SRC"/seed?.onnx "$SRC"/ort* "$SRC"/example?.jpg "$SRC"/validation.json /tmp/app-assets/
+cp "$SRC"/seed?.onnx "$SRC"/ort* "$SRC"/example?.jpg "$SRC"/examples.json "$SRC"/validation.json /tmp/app-assets/
 cd /tmp/app-assets
 git init -q -b app-assets && git add .
 git -c user.name="Kishor Tatavarty" -c user.email="kishor-tatavarty@users.noreply.github.com" commit -q -m "Browser demo assets: int8 ConvNeXt seeds, onnxruntime-web, examples

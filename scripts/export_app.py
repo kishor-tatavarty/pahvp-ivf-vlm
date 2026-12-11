@@ -121,10 +121,33 @@ for name, L in [("fp32", full), ("int8", q8)]:
 # 4) browser runtime files (onnxruntime-web 1.17.3) and three example images
 for f in ["ort.min.js", "ort-wasm-simd.wasm", "ort-wasm.wasm"]:
     urllib.request.urlretrieve(f"https://cdn.jsdelivr.net/npm/onnxruntime-web@1.17.3/dist/{f}", OUT / f)
-ex = {"example1.jpg": None, "example2.jpg": None, "example3.jpg": None}
-pick = g[(g.ICM.isin(["0", "1", "2"])) & (g.EXP.isin(["2", "3", "4"]))].sample(3, random_state=3).index
-for (fn, _), n in zip(ex.items(), pick):
-    Image.open(IMG / n).convert("RGB").resize((SIZE, SIZE)).save(OUT / fn, quality=90); ex[fn] = n
-report["examples"] = ex
+# six example embryos for the demo: ICM A, B, C, an early embryo, one CNN-panel disagreement, one more
+ens = {}
+for (h, k), a0 in zip(HEADS.items(), [0, 5, 9]):
+    ens[h] = np.mean([sm(l[:, a0:a0 + k]) for l in q8], 0).argmax(1)
+icm_lab = np.array([lab(v, 4) for v in g["ICM"]]); exp_lab = np.array([lab(v, 5) for v in g["EXP"]])
+rs = np.random.default_rng(11); picks = []
+def pick(mask, why):
+    idx = [i for i in np.nonzero(mask)[0] if i not in [p_[0] for p_ in picks]]
+    if idx: picks.append((int(rs.choice(idx)), why))
+agree = ens["ICM"] == icm_lab
+pick((icm_lab == 0) & agree & (exp_lab >= 2), "ICM A, model agrees")
+pick((icm_lab == 1) & agree, "ICM B, model agrees")
+pick((icm_lab == 2), "ICM C")
+pick((exp_lab <= 1) & (icm_lab == 3), "early blastocyst (ICM/TE not gradable)")
+pick((icm_lab == 1) & (ens["ICM"] == 0), "disagreement: panel B, model A")
+pick((icm_lab == 0) & agree & (exp_lab == 4), "fully expanded, ICM A")
+G = ["1", "2", "3", "4", "5"]; L = ["A", "B", "C", "ND"]
+def gtxt(v, h):
+    x = lab(v, 5 if h == "EXP" else 4)
+    return "NA" if x < 0 else (G[x] if h == "EXP" else L[x])
+examples = []
+for j, (i, why) in enumerate(picks, 1):
+    n = test[i]; fn = f"example{j}.jpg"
+    Image.open(IMG / n).convert("RGB").resize((SIZE, SIZE)).save(OUT / fn, quality=90)
+    examples.append(dict(file=fn, source_image=n, why=why,
+                         panel={h: gtxt(g.at[n, h], h) for h in HEADS}))
+json.dump(examples, open(OUT / "examples.json", "w"), indent=1)
+report["examples"] = examples
 json.dump(report, open(OUT / "validation.json", "w"), indent=1)
 print("done:", sorted(p.name for p in OUT.iterdir()))

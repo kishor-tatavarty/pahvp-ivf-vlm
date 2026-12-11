@@ -123,7 +123,6 @@ We used one NVIDIA H100 (80 GB) for the VLM runs and an A40 for the CNN runs. Th
 | 17 | `explain_vlm.py`, `vlm_probe.py`, `diagnose.py` | VLM gradient maps, blank/zoom probes, rationale location test |
 | 18 | `finalize.py` | CNN-LSTM κ per seed, heat-map figure |
 | 19 | `explain_stats.py` | Recomputes every explanation-study interval in the paper from the released per-image files (CPU, under a minute) |
-| — | `export_app.py`, `push_app_assets.sh` | Not used in the paper: exports the five CNN seeds for an in-browser research demo |
 
 `run_queue.sh` runs steps 6–10 for the paper's later experiments in one unattended queue (about 4 hours on an H100):
 
